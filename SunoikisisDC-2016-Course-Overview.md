@@ -1,4 +1,4 @@
-# Sunoikisis DC 2015 course - overview
+# Sunoikisis DC 2016 course - overview
 
 ###Technical approaches concerning Digital Classics
 
