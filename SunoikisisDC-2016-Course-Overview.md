@@ -15,7 +15,8 @@ Students will be introduced to a range of technical approaches concerning Digita
 * [Pelagios - Recogito] (http://pelagios.org/recogito/?collection=greek+tradition)
 * [TimeMapper] (http://timemapper.okfnlabs.org)
 * [hypothes.is annotations] (https://github.com/PerseusDL/perseids_docs/wiki/hypothes.is-annotations)
-* [Damos - Database of Mycenaean at Oslo](https://www2.hf.uio.no/damos/index/about) 
+* [Dāmos - Database of Mycenaean at Oslo](https://www2.hf.uio.no/damos/index/about)
+* [The Digital Epigraphy and Archaeology Project](http://www.digitalepigraphy.org)
 
 ## Syllabus
 See [SunoikisisDC 2016 - Course Syllabus](https://docs.google.com/document/d/1qa7BiN3SRB8Zf2HFfZRZOtD9XCEM6HN8ceWb2-5B6NM/edit)
