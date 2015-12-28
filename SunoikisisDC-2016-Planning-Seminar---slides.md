@@ -1,3 +1,4 @@
+* [Aurélien Berra - Digital Classics in Paris](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_PlanningSeminar_Slides/berra_2015-12-16_sunoikisisdc_leipzig_slides.pdf)
 * [Monica Berti - Introduction to the Seminar](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_PlanningSeminar_Slides/Monica_Berti_1.pdf)
 * [Monica Berti - Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_PlanningSeminar_Slides/Monica_Berti_2.pdf)
 * [Monica Berti - SunoikisisDC 2016 Syllabus](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_PlanningSeminar_Slides/Monica_Berti_3.pdf)
