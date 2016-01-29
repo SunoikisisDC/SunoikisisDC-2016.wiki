@@ -1,3 +1,3 @@
 ## Aligned Translations, Treebanking Part I (May 11)
 
-Neven Jovanovič and Anise D'Orange Ferreira
+Neven Jovanovič (University of Zagreb) and Anise D'Orange Ferreira (UNESP Araraquara)
