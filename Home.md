@@ -26,3 +26,4 @@ SunoikisisDC 2016 Syllabus
 * [Annotating Quotations and Text Reuses (June 8)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotating-Quotations-and-Text-Reuses-%28June-8%29)
 * [Presenting SunoikisisDC 2016 Results at the CHS Common Day (June 15)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Presenting-SunoikisisDC-2016-Results-at-the-CHS-Common-Day-%28June-15%29)
 * [Digitizing Inscriptions from Georgia (June 22)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Digitizing-Inscriptions-from-Georgia-%28June-22%29)
+*[Homeric and Epigraphic poetry: Treebank Analysis, Translation Alignment, EpiDoc, Poetic Formulas (June 29)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Homeric-and-Epigraphic-poetry:--Treebank-Analysis,-Translation-Alignment,-EpiDoc,-Poetic-Formulas-%28June-29%29)
