@@ -11,3 +11,4 @@ SunoikisisDC 2016 Syllabus
 * [Named Entity Recognition: SNAP and Recogito (February 24)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Named-Entity-Recognition:-SNAP-and-Recogito-%28February-24%29)
 * [Encoding of Ancient Texts (Leiden, EpiDoc, EAGLE, SoSOL) (March 2)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Encoding-of-ancient-texts-%28Leiden,-EpiDoc,-EAGLE,-SoSOL%29-%28March-2%29)
 * [Annotation and alignment of texts and objects (Perseids, Wikimedia Commons, Flickr) (March 9)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-and-alignment-of-texts-and-objects-%28Perseids,-Wikimedia-Commons,-Flickr%29-%28March-9%29)
+* [3D Imaging, Scanning, Printing (March 16)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Imaging,-Scanning,-Printing-%28March-16%29)
