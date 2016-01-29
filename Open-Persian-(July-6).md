@@ -1,3 +1,3 @@
 ## Open Persian (July 6)
 
-Maryam Foradi
+Maryam Foradi (University of Leipzig)
