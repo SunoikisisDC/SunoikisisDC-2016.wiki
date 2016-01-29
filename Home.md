@@ -23,3 +23,4 @@ SunoikisisDC 2016 Syllabus
 * [Aligned Translations, Treebanking Part II (May 18)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-%28May-18%29)
 * [Reading Plato with Digital Tools (May 25)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Reading-Plato-with-Digital-Tools-%28May-25%29)
 * [Text and Digital Editing (Lexicography and Geography) (June 1)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Text-and-Digital-Editing-%28Lexicography-and-Geography%29-%28June-1%29)
+* [Annotating Quotations and Text Reuses (June 8)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotating-Quotations-and-Text-Reuses-%28June-8%29)
