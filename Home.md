@@ -16,3 +16,4 @@ SunoikisisDC 2016 Syllabus
 * [Treebanking Euripides’ Helen (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Treebanking-Euripides%E2%80%99-Helen-%28March-30%29)
 * [Inscriptions in Lucian’s True History (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Inscriptions-in-Lucian%E2%80%99s-True-History-%28April-6%29)
 * [Odyssey: Named Entities Annotation, Translation Alignment (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-6%29)
+* [Students Presentation (University of Florida) (April 20)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Students-Presentation-%28University-of-Florida%29-%28April-20%29)
