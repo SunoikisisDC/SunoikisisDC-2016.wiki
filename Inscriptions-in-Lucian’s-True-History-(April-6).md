@@ -1,3 +1,3 @@
 ## Inscriptions in Lucian’s True History (April 6)
 
-Michèle Brunet and Students
+Michèle Brunet and her Students
