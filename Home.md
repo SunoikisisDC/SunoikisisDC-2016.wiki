@@ -15,7 +15,7 @@
 * [3D Modelling (March 23)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Modelling-%28March-23%29)
 * [Treebanking Euripides’ Helen (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Treebanking-Euripides%E2%80%99-Helen-%28March-30%29)
 * [Inscriptions in Lucian’s True History (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Inscriptions-in-Lucian%E2%80%99s-True-History-%28April-6%29)
-* [Odyssey: Named Entities Annotation, Translation Alignment (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-6%29)
+* [Odyssey: Named Entities Annotation, Translation Alignment (April 13)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-13%29)
 * [Students Presentation (University of Florida) (April 20)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Students-Presentation-%28University-of-Florida%29-%28April-20%29)
 * [Aristotle: Translation Alignment (Greek, Latin, Arabic) (April 27)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29)
 * [Annotation of Geographical Data: Visualizing Ancient Space (Recogito Implemented Platform) (May 4)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-of-Geographical-Data:-Visualizing-Ancient-Space-%28Recogito-Implemented-Platform%29-%28May-4%29)
