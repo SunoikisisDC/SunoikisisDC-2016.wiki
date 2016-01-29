@@ -2,5 +2,8 @@
 
 Monica Berti (University of Leipzig) and Gregory Crane (Tufts University and University of Leipzig)
 
+***
+
+
 * [Sunoikisis Planning Seminar - CHS](http://wp.chs.harvard.edu/sunoikisis/2015/11/18/a-sunoikisis-summer/)
 
