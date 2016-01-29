@@ -1,7 +1,6 @@
 ## Welcome to the SunoikisisDC-2016 wiki!
 
 * [SunoikisisDC 2016 Course Overview](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/SunoikisisDC-2016-Course-Overview)
-***
 
 ## SunoikisisDC 2016 Syllabus (class outlines of each common session)
 **Common sessions: Wednesdays 17:00-18:15 CET**
