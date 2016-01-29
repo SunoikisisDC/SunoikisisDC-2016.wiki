@@ -1,9 +1,11 @@
 ## Welcome to the SunoikisisDC-2016 wiki!
 
 * [SunoikisisDC 2016 Course Overview](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/SunoikisisDC-2016-Course-Overview)
+***
 
-===
-## SunoikisisDC 2016 Syllabus (class outlines)
+## SunoikisisDC 2016 Syllabus (class outlines of each common session)
+**Common sessions: Wednesdays 17:00-18:15 CET**
+
 1. [Introduction to the Course (February 3)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-the-Course-%28February-3%29)
 2. [Introduction to Treebanking Part I (February 10)
 ](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-Treebanking-Part-I-%28February-10%29)
