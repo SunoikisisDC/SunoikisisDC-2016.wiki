@@ -13,3 +13,4 @@ SunoikisisDC 2016 Syllabus
 * [Annotation and alignment of texts and objects (Perseids, Wikimedia Commons, Flickr) (March 9)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-and-alignment-of-texts-and-objects-%28Perseids,-Wikimedia-Commons,-Flickr%29-%28March-9%29)
 * [3D Imaging, Scanning, Printing (March 16)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Imaging,-Scanning,-Printing-%28March-16%29)
 * [3D Modelling (March 23)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Modelling-%28March-23%29)
+* [Treebanking Euripides’ Helen (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Treebanking-Euripides%E2%80%99-Helen-%28March-30%29)
