@@ -9,3 +9,4 @@ SunoikisisDC 2016 Syllabus
 ](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-Treebanking-Part-I-%28February-10%29)
 * [Introduction to Treebanking Part II (February 17)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-Treebanking-Part-II-%28February-17%29)
 * [Named Entity Recognition: SNAP and Recogito (February 24)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Named-Entity-Recognition:-SNAP-and-Recogito-%28February-24%29)
+* [Encoding of ancient texts (Leiden, EpiDoc, EAGLE, SoSOL) (March 2)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Encoding-of-ancient-texts-%28Leiden,-EpiDoc,-EAGLE,-SoSOL%29-%28March-2%29)
