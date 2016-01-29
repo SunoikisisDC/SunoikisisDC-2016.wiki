@@ -4,3 +4,4 @@ Welcome to the SunoikisisDC-2016 wiki!
 
 ===
 SunoikisisDC 2016 Syllabus
+* [Introduction to the Course](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-the-Course)
