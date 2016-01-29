@@ -1,3 +1,3 @@
-Introduction to the Course (February 3)
+## Introduction to the Course (February 3)
 
 Monica Berti
