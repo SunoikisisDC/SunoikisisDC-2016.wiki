@@ -19,3 +19,4 @@ SunoikisisDC 2016 Syllabus
 * [Students Presentation (University of Florida) (April 20)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Students-Presentation-%28University-of-Florida%29-%28April-20%29)
 * [Aristotle: Translation Alignment (Greek, Latin, Arabic) (April 27)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29)
 * [Annotation of Geographical Data: Visualizing Ancient Space (Recogito Implemented Platform) (May 4)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-of-Geographical-Data:-Visualizing-Ancient-Space-%28Recogito-Implemented-Platform%29-%28May-4%29)
+* [Aligned Translations, Treebanking (May 11)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-%28May-11%29)
