@@ -1,3 +1,3 @@
 ## Treebanking Euripides’ Helen (March 30)
 
-Usama A. Gad and Kenny Morrell
+Usama A. Gad, Kenny Morrell, and Matthew Harrington
