@@ -21,3 +21,4 @@ SunoikisisDC 2016 Syllabus
 * [Annotation of Geographical Data: Visualizing Ancient Space (Recogito Implemented Platform) (May 4)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-of-Geographical-Data:-Visualizing-Ancient-Space-%28Recogito-Implemented-Platform%29-%28May-4%29)
 * [Aligned Translations, Treebanking Part I (May 11)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-%28May-11%29)
 * [Aligned Translations, Treebanking Part II (May 18)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-%28May-18%29)
+* [Reading Plato with Digital Tools (May 25)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Reading-Plato-with-Digital-Tools-%28May-25%29)
