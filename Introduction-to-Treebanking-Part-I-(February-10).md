@@ -20,20 +20,20 @@ Required tasks
 
 * Alternatively, if you cannot follow Latin, focus on English (note, however, that the rules for Latin annotation are different from those for English in a few respects. Documentation can be found on the website for Universal Dependencies, whose link is in required readings below):
 
-* Go to Stanford CoreNLP, where you can have sentence automatic annotation (simply type a sentence in the form field). Examples you can use are:
+* Go to Stanford <a href="http://corenlp.run/" target="_blank">CoreNLP</a>, where you can have sentence automatic annotation (simply type a sentence in the form field). Examples you can use are:
  * A Wolf and a Lamb had come to the same stream.
  * This fable is applicable to those men who, under false pretences,
  * oppress the innocent.
  * A Wolf indicted a Fox upon a charge of theft.
 
 Required readings
-* Dag Haug, “Treebanks in historical linguistic research” in Carlotta Viti (ed.), Perspectives on Historical Syntax, Benjamins 2015, p. 188-202. A preprint is available here. For the published version context Dag Haug at daghaug@ifikk.uio.no 
+* Dag Haug, “Treebanks in historical linguistic research” in Carlotta Viti (ed.), Perspectives on Historical Syntax, Benjamins 2015, p. 188-202. A preprint is available <a href="http://folk.uio.no/daghaug/historical-treebanks.pdf" target="_blank">here</a>. For the published version context Dag Haug at daghaug@ifikk.uio.no 
 * Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only Chapter 3, i.e., from here to here, including analysis of the hyperlinked examples)
 * Bamman David & al. 2008. Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3). http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf (only p. 3-21; 24; 26)
 * Universal Dependencies: http://universaldependencies.github.io/docs/#language-en (In particular: Introduction and Syntax: General Principles)
 
 Practical exercise:
-* Create an account on Perseids (instruction here; insert the following text with the Text input method described in 3.1)
+* Create an account on <a href="https://sites.tufts.edu/perseids/instructions/treebanking-instructions/creating-a-new-treebank-annotation/" target="_blank">Perseids</a> (instruction here; insert the following text with the Text input method described in 3.1)
  * Beneficiorum simplex ratio est: tantum erogatur; si reddet aliquid, lucrum est, si non reddet, damnum non est. Ego illud dedi, ut darem. Nemo beneficia in calendario scribit nec avarus exactor ad horam et diem appellat. Numquam illa vir bonus cogitat nisi admonitus a reddente; alioqui in formam crediti transeunt. Turpis feneratio est beneficium expensum ferre.
 	
 * Treebank the passage (there should be at least two independent annotators, i.e., they should not talk to each other about the annotation of the passage)
