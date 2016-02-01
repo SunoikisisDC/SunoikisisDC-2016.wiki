@@ -3,6 +3,7 @@
 * [SunoikisisDC 2016 Course Overview](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/SunoikisisDC-2016-Course-Overview)
 * [SunoikisisDC Google+ Community](https://plus.google.com/communities/111554347732292682282)
 * [SunoikisisDC Google Group](https://groups.google.com/forum/#!forum/sunoikisisdc)
+* [SunoikisisDC YouTube Channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw)
 
 ## SunoikisisDC 2016 Syllabus (class outlines of each common session)
 **Common sessions: Wednesdays 17:00-18:15 CET**
