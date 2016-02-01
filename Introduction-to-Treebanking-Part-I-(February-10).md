@@ -16,7 +16,7 @@ Outline of class:
 * Querying with INESS query language: http://iness.uib.no
 
 Required tasks 
-* Go through the analysis of at least the first 20 sentences of Phaedrus' <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27645" target="_blank">Fables</a> and Aesop's Fables (Aesop’s fables also have semantic annotation: click on the SG tab on the right to see it) 
+* Go through the analysis of at least the first 20 sentences of Phaedrus' <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27645" target="_blank">Fables</a> and Aesop's <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598" target="_blank">Fables</a> (Aesop’s fables also have semantic annotation: click on the SG tab on the right to see it) 
 
 * Alternatively, if you cannot follow Latin, focus on English (note, however, that the rules for Latin annotation are different from those for English in a few respects. Documentation can be found on the website for Universal Dependencies, whose link is in required readings below):
 
