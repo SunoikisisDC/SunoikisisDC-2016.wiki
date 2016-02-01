@@ -17,15 +17,14 @@ The lecture aims to be a gentle introduction to what treebanking is and how it c
 **Required tasks**
 * Go through the analysis of at least the first 20 sentences of Phaedrus' <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27645" target="_blank">Fables</a> and Aesop's <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598" target="_blank">Fables</a> (Aesop’s fables also have semantic annotation: click on the SG tab on the right to see it) 
 
-* Alternatively, if you cannot follow Latin, focus on English (note, however, that the rules for Latin annotation are different from those for English in a few respects. Documentation can be found on the website for Universal Dependencies, whose link is in required readings below):
- * Go to Stanford <a href="http://corenlp.run/" target="_blank">CoreNLP</a>, where you can have sentence automatic annotation (simply type a sentence in the form field). Examples you can use are:
-  * A Wolf and a Lamb had come to the same stream.
-  * This fable is applicable to those men who, under false pretences,
-  * oppress the innocent.
-  * A Wolf indicted a Fox upon a charge of theft.
+* Alternatively, if you cannot follow Latin, focus on English (note, however, that the rules for Latin annotation are different from those for English in a few respects. Documentation can be found on the website for Universal Dependencies, whose link is in "required readings" below):
+ * Go to Stanford <a href="http://corenlp.run/" target="_blank">CoreNLP</a>, where you can have automatic sentence annotation (simply, type a sentence in the form field). Examples you can use are:  
+  A Wolf and a Lamb had come to the same stream.  
+  This fable is applicable to those men who, under false pretences, oppress the innocent.  
+  A Wolf indicted a Fox upon a charge of theft.  
 
 **Required readings**
-* Dag Haug, “Treebanks in historical linguistic research” in Carlotta Viti (ed.), Perspectives on Historical Syntax, Benjamins 2015, p. 188-202. A preprint is available <a href="http://folk.uio.no/daghaug/historical-treebanks.pdf" target="_blank">here</a>. For the published version context Dag Haug at daghaug@ifikk.uio.no 
+* Dag Haug. 2015. Treebanks in historical linguistic research. In Carlotta Viti (ed.), Perspectives on Historical Syntax, Benjamins, 188-202. A preprint is available <a href="http://folk.uio.no/daghaug/historical-treebanks.pdf" target="_blank">here</a>. For the published version contact Dag Haug at daghaug@ifikk.uio.no 
 * Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only <a href="https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md" target="_blank">Chapter 3</a>, including analysis of the hyperlinked examples)
 * Bamman David & al. 2008. Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3). http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf (only p. 3-21; 24; 26)
 * Universal Dependencies: http://universaldependencies.github.io/docs/#language-en (In particular: Introduction and Syntax: General Principles)
