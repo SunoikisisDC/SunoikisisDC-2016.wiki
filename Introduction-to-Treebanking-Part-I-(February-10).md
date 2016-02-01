@@ -28,12 +28,12 @@ Required tasks
 
 Required readings
 * Dag Haug, “Treebanks in historical linguistic research” in Carlotta Viti (ed.), Perspectives on Historical Syntax, Benjamins 2015, p. 188-202. A preprint is available <a href="http://folk.uio.no/daghaug/historical-treebanks.pdf" target="_blank">here</a>. For the published version context Dag Haug at daghaug@ifikk.uio.no 
-* Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only Chapter 3, i.e., from here to here, including analysis of the hyperlinked examples)
+* Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only Chapter 3, including analysis of the hyperlinked examples)
 * Bamman David & al. 2008. Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3). http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf (only p. 3-21; 24; 26)
 * Universal Dependencies: http://universaldependencies.github.io/docs/#language-en (In particular: Introduction and Syntax: General Principles)
 
 Practical exercise:
-* Create an account on <a href="https://sites.tufts.edu/perseids/instructions/treebanking-instructions/creating-a-new-treebank-annotation/" target="_blank">Perseids</a> (instruction here; insert the following text with the Text input method described in 3.1)
+* Create an account on <a href="https://sites.tufts.edu/perseids/instructions/treebanking-instructions/creating-a-new-treebank-annotation/" target="_blank">Perseids</a> (insert the following text with the Text input method described in 3.1)
  * Beneficiorum simplex ratio est: tantum erogatur; si reddet aliquid, lucrum est, si non reddet, damnum non est. Ego illud dedi, ut darem. Nemo beneficia in calendario scribit nec avarus exactor ad horam et diem appellat. Numquam illa vir bonus cogitat nisi admonitus a reddente; alioqui in formam crediti transeunt. Turpis feneratio est beneficium expensum ferre.
 	
 * Treebank the passage (there should be at least two independent annotators, i.e., they should not talk to each other about the annotation of the passage)
