@@ -28,7 +28,7 @@ Required tasks
 
 Required readings
 * Dag Haug, “Treebanks in historical linguistic research” in Carlotta Viti (ed.), Perspectives on Historical Syntax, Benjamins 2015, p. 188-202. A preprint is available <a href="http://folk.uio.no/daghaug/historical-treebanks.pdf" target="_blank">here</a>. For the published version context Dag Haug at daghaug@ifikk.uio.no 
-* Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only Chapter 3, including analysis of the hyperlinked examples)
+* Celano, Giuseppe G. A. 2014. Guidelines for the annotation of the Ancient Greek Dependency Treebank 2.0. https://github.com/PerseusDL/treebank_data/edit/master/AGDT2/guidelines (only <a href="https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md" target="_blank">Chapter 3</a>, including analysis of the hyperlinked examples)
 * Bamman David & al. 2008. Guidelines for the Syntactic Annotation of Latin Treebanks (v. 1.3). http://nlp.perseus.tufts.edu/syntax/treebank/1.3/docs/guidelines.pdf (only p. 3-21; 24; 26)
 * Universal Dependencies: http://universaldependencies.github.io/docs/#language-en (In particular: Introduction and Syntax: General Principles)
 
