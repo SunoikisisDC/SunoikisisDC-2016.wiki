@@ -2,9 +2,9 @@
 
 Giuseppe G.A. Celano (University of Leipzig) and Dag Haug (University of Oslo)
 
-Sunoikisis Digital Classics 2016
-Session 2: Introduction to treebanking
-February 10, 2016, 17h–18h15 CET
+Sunoikisis Digital Classics 2016  
+Session 2: Introduction to treebanking  
+February 10, 2016, 17h–18h15 CET  
 Giuseppe Celano (University of Leipzig) and Dag Haug (University of Oslo)
 
 The lecture aims to be a gentle introduction to what treebanking is and how it can be useful for (linguistic) research.
@@ -16,7 +16,7 @@ Outline of class:
 * Querying with INESS query language: http://iness.uib.no
 
 Required tasks 
-* Go through the analysis of at least the first 20 sentences of Phaedrus' Fables and Aesop's Fables (Aesop’s fables also have semantic annotation: click on the SG tab on the right to see it) 
+* Go through the analysis of at least the first 20 sentences of Phaedrus' <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27645" target="_blank">Fables</a> and Aesop's Fables (Aesop’s fables also have semantic annotation: click on the SG tab on the right to see it) 
 
 * Alternatively, if you cannot follow Latin, focus on English (note, however, that the rules for Latin annotation are different from those for English in a few respects. Documentation can be found on the website for Universal Dependencies, whose link is in required readings below):
 
