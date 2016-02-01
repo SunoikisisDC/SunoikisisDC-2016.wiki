@@ -12,8 +12,8 @@ The lecture aims to be a gentle introduction to what treebanking is and how it c
 Outline of class:
 * Introduction to treebanking (GC 30 min)
 * Using and querying treebanks (DH 30 min)
-* Use cases for treebanks
-* Querying with INESS query language: http://iness.uib.no
+ * Use cases for treebanks
+ * Querying with INESS query language: http://iness.uib.no
 
 Required tasks 
 * Go through the analysis of at least the first 20 sentences of Phaedrus' <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27645" target="_blank">Fables</a> and Aesop's <a href="http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=27598" target="_blank">Fables</a> (Aesop’s fables also have semantic annotation: click on the SG tab on the right to see it) 
