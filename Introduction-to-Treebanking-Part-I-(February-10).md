@@ -37,7 +37,8 @@ Practical exercise:
  * Beneficiorum simplex ratio est: tantum erogatur; si reddet aliquid, lucrum est, si non reddet, damnum non est. Ego illud dedi, ut darem. Nemo beneficia in calendario scribit nec avarus exactor ad horam et diem appellat. Numquam illa vir bonus cogitat nisi admonitus a reddente; alioqui in formam crediti transeunt. Turpis feneratio est beneficium expensum ferre.
 	
 * Treebank the passage (there should be at least two independent annotators, i.e., they should not talk to each other about the annotation of the passage)
- * Query exercise to come
+
+* Query exercise to come
 
 
 
