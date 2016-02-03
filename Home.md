@@ -7,6 +7,7 @@
 
 ***
 * [SunoikisisDC 2016 Common Session Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/tree/master/SunoikisisDC2016_SummerSemester_Slides)
+* [SunoikisisDC 2016 Common Sessions Live Broadcast](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/SunoikisisDC-2016-Common-Sessions-Live-Broadcast)
 
 ***
 
