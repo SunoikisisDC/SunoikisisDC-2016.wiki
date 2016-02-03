@@ -1,1 +1,1 @@
-* [SunoikisisDC 2016 - 1st Common Session, February 3, 2016](https://www.youtube.com/watch?v=ZFPEY1rZEKw)
+* [SunoikisisDC 2016 - 1st Common Session, February 3, 2016: Introduction to the Course (Monica Berti)](https://www.youtube.com/watch?v=ZFPEY1rZEKw)
