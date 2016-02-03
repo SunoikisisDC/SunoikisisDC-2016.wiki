@@ -18,10 +18,12 @@ In the final part of the session, some advanced applications with the annotated 
 1. Exercise (15 min)
 
 **Required reading**
+
 * Mark Depauw and Bart Van Beek (2009), “People in Greek Documentary Papyri. First Results of a Research Project.” _Journal of Juristic Papyrology_ 39, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
 * Tom Elliott and Sean Gillies, “Digital Geography and Classics”, _Digital Humanities Quarterly_, 2009 3.1, Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html 
 
 **Further reading**
+
 * Elton Barker, Leif Isaksen et al. (2013), “On using a digital resources for the study of an ancient greek text: the case of Herodotus’ Histories”, in Stuart Dunn and Simon Mahony (eds.), _The Digital Classicist 2013_. Bulletin of the Institute of Classical Studies Supplement (122), Institute of Classical Studies, University of London, pp. 45-62, Available: http://oro.open.ac.uk/34498/8/Barker_etal2013_Hestia_BICS.pdf 
 * Laurie Pearce and Patrick Schmitz (2014), “Berkeley Prosopography Services.” _ISAW Papers_ 7.19. Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/pearce-schmitz/
 * Rainer Simon, Elton Barker, et al. (2015). “Linking early geospatial documents, one place at a time: annotation of geographic documents with Recogito.” e-Perimetron, 10.2, pp. 49–59. Available: http://oro.open.ac.uk/43613/1/Simon_et_al.pdf
@@ -30,9 +32,11 @@ In the final part of the session, some advanced applications with the annotated 
   *  Thomas Elliott, Sebastian Heath and John Muccigrosso (eds.), _Current Practice in Linked Open Data for the Ancient World_, ISAW Papers 7 (2014). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/
 
 **Essay title**
+
 With reference to either prosopography (people) or geography (places) or another type of ancient data, describe and assess the value Linked Open Data currently has for ancient studies.
 
 **Exercise**
+
 As a possible assignment, the students will have to create their own small dataset annotating and geotagging a chosen text or image on Recogito.
 
 1. Familiarise yourself with the [Pelagios Annotation Principles](https://docs.google.com/document/d/14_cUJ7nNK__eFldeqsomgDpIhDjoDdpg0mUhbbT-fpM)
