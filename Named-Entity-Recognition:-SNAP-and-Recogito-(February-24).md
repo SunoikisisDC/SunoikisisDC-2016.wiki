@@ -10,6 +10,7 @@ This session aims to provide a framework about manual techniques of Named Entity
 In the final part of the session, some advanced applications with the annotated data will be presented: it will be shown how geotagged texts can be manipulated with some basic features to provide a better understanding of their spatial concept and model. 
 
 **Outline of the class**
+
 1. Introduction to NER (15 min)
 1. The SNAP:DRGN project (10 min)
 1. Pelagios and Recogito practical session (20 min)
