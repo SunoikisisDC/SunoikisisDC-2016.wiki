@@ -11,7 +11,7 @@
 
 ***
 
-## SunoikisisDC 2016 Syllabus (class outlines of each common session)
+## SunoikisisDC 2016 Syllabus (class outlines)
 **Common sessions: Wednesdays 17:00-18:15 CET**
 
 1. [Introduction to the Course (February 3)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-the-Course-%28February-3%29)
