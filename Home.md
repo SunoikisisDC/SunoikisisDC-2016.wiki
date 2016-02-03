@@ -5,6 +5,10 @@
 * [SunoikisisDC Google Group](https://groups.google.com/forum/#!forum/sunoikisisdc)
 * [SunoikisisDC YouTube Channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw)
 
+***
+* [SunoikisisDC 2016 Common Session Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/tree/master/SunoikisisDC2016_SummerSemester_Slides)
+***
+
 ## SunoikisisDC 2016 Syllabus (class outlines of each common session)
 **Common sessions: Wednesdays 17:00-18:15 CET**
 
