@@ -28,6 +28,6 @@ Discuss the importance of the use of open, community standards (such as TEI XML 
 
 Three options:
 
-# *EITHER*: mark up three texts of your choice (some sample inscriptions or papyri or Mycenaean tablets or English inscriptions) in EpiDoc using Oxygen. Encode (i) the transcribed text according to Leiden/EpiDoc correspondence; (ii) any personal or place names in the text, disambiguating to SNAP/Pelagios where possible.
-# *OR*: with your tutor’s guidance, use the SoSOL tags-free editor to markup the transcribed text of your three examples according to EpiDoc principles, then download the XML to your computer, and tag place and personal names in Oxygen;
-# *OR*: with your tutor’s guidance, select three papyrological texts that are not yet transcribed in the Duke Databank of Documentary Papyri, and use the SoSOL editor to mark up the texts according to DDbDP principles.
+1. *EITHER*: mark up three texts of your choice (some sample inscriptions or papyri or Mycenaean tablets or English inscriptions) in EpiDoc using Oxygen. Encode (i) the transcribed text according to Leiden/EpiDoc correspondence; (ii) any personal or place names in the text, disambiguating to SNAP/Pelagios where possible.
+1. *OR*: with your tutor’s guidance, use the SoSOL tags-free editor to markup the transcribed text of your three examples according to EpiDoc principles, then download the XML to your computer, and tag place and personal names in Oxygen;
+1. *OR*: with your tutor’s guidance, select three papyrological texts that are not yet transcribed in the Duke Databank of Documentary Papyri, and use the SoSOL editor to mark up the texts according to DDbDP principles.
