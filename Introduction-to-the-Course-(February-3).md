@@ -2,6 +2,9 @@
 
 Monica Berti (University of Leipzig)
 
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/01_1stCommonSession.pdf)
+* [Live Broadcast](https://www.youtube.com/watch?v=ZFPEY1rZEKw)
+
 ***
 
 The aim of this common session is to present SunoikisisDC and to discuss the syllabus for the Summer Semester 2016.
