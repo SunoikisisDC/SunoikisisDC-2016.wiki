@@ -1,6 +1,10 @@
 ## Introduction to Treebanking Part I (February 10)
 
 Giuseppe G.A. Celano (University of Leipzig) and Dag Haug (University of Oslo)
+
+* [Slides]
+* [Live Broadcast](https://www.youtube.com/watch?v=Btk5UX-fsOY)
+
 ***
 
 Sunoikisis Digital Classics 2016  
