@@ -2,7 +2,7 @@
 
 Giuseppe G.A. Celano (University of Leipzig) and Dag Haug (University of Oslo)
 
-* Slides
+* Slides 1 and [Slides 2](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/03_2ndCommonSession.pdf)
 * [Live Broadcast](https://www.youtube.com/watch?v=Btk5UX-fsOY)
 
 ***
