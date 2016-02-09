@@ -2,7 +2,7 @@
 
 Giuseppe G.A. Celano (University of Leipzig) and Dag Haug (University of Oslo)
 
-* [Slides]
+* Slides
 * [Live Broadcast](https://www.youtube.com/watch?v=Btk5UX-fsOY)
 
 ***
