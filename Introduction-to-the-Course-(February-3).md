@@ -13,5 +13,3 @@ An invitation to join a Google Hangout on Air will be posted in our [Google+ Com
 If you can't join the Google Hangout on Air, you can nevertheless follow the common session on [YouTube](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw).
 
 See you on February 3 at 17:00 CET.
-
-* [1st Common Session Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/01_1stCommonSession.pdf)
