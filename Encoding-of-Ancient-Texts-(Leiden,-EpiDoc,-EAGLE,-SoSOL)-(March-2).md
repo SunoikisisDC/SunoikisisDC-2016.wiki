@@ -4,11 +4,11 @@ Federico Aurora (University of Oslo), Gabriel Bodard (University of London), and
 
 ***
 
-*Summary:*
+####Summary:
 
 This class will introduce students to some methods, standards and best practices in the encoding of ancient text. We will discuss the principles of XML markup and the mapping between the Leiden conventions and the TEI/EpiDoc standard. A case study on Mycenaean will discuss in more depth the process of designing and implementing a standard for text encoding of non-alphabetic scripts which currently stretches the limits of the TEI. The discussions will be followed by a short introduction to tools and guidelines, and a tutorial including a live demonstration. 
 
-*Required Reading:*
+####Required Reading:
 
 * H. Cayless, C.M. Roueché, et al. (2009), "Epigraphy in 2017." Digital Humanities Quarterly 3.1. Available: http://digitalhumanities.org/dhq/vol/3/1/000030/000030.html
 * Laura Löser (2014), “Meeting the Needs of Today’s Audiences of Epigraphy with Digital Editions.” In Orlandi, Santucci et al., Information Technologies for Epigraphy and Cultural Heritage. Proceedings of the First EAGLE International Conference. Rome. Available: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf#5f
