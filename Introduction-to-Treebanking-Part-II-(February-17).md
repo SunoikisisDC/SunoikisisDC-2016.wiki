@@ -1,6 +1,9 @@
 ## Introduction to Treebanking Part II (February 17)
 
 Giuseppe G.A. Celano (University of Leipzig) 
+
+* [Live Broadcast](http://www.youtube.com/watch?v=2z2oxu8OMqQ)
+
 ***
 
 See class outline for [Introduction to Treebanking Part II (February 17)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-Treebanking-Part-I-%28February-10%29)
