@@ -46,4 +46,4 @@ As a possible assignment, the students will have to create their own small datas
 1. Select a dataset in a chosen language (text or map image) in Recogito (probably with guidance from your tutor)
 1. Annotate roughly 50-100 placenames in text or as many placenames on a map as you can (ideally 15-30). NB: follow the Annotation Principles carefully 
 1. Work through the names you have annotated, and georesolve or flag as many as you can (ideally at least half of them). NB: follow the beginner’s tutorial carefully
-1. **Optional**: Look at the maps, document stats and other visualizations in Recogito for the material you have added. Try downloading the geodata as a CSV file, and visualize it in Google Maps. What can you learn from the data you have annotated?
+1. **Optional**: Look at the maps, document stats and other visualizations in Recogito for the material you have added. Try downloading the geodata as a CSV file, and visualize it in QGIS following the tutorial provided. What can you learn from the data you have annotated?
