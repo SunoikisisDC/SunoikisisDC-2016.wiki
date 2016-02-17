@@ -31,8 +31,8 @@ Essay suggestion: on the basis of the required modules from the TEI Guidelines, 
 
 Required reading
 * for dictionaries: 
-** [Gerhard Budin, Stefan Majewski, and Karlheinz Mörth, "Creating Lexical Resources in TEI P5. A Schema for Multi-purpose Digital Dictionaries", Journal of the Text Encoding Initiative 2012(3).](https://jtei.revues.org/522)
-** [Laurent Romary and Werner Wegstein, "Consistent Modeling of Heterogeneous Lexical Structures", Journal of the Text Encoding Initiative 2012(3).](http://jtei.revues.org/540)
+   + [Gerhard Budin, Stefan Majewski, and Karlheinz Mörth, "Creating Lexical Resources in TEI P5. A Schema for Multi-purpose Digital Dictionaries", Journal of the Text Encoding Initiative 2012(3).](https://jtei.revues.org/522)
+   + [Laurent Romary and Werner Wegstein, "Consistent Modeling of Heterogeneous Lexical Structures", Journal of the Text Encoding Initiative 2012(3).](http://jtei.revues.org/540)
 
 * Geographical data (several modules) 
 
