@@ -30,9 +30,11 @@ Essay suggestion: on the basis of the required modules from the TEI Guidelines, 
 ## Bibliography
 
 Required reading
+* for dictionaries: [Gerhard Budin, Stefan Majewski, and Karlheinz Mörth, "Creating Lexical Resources in TEI P5. A Schema for Multi-purpose Digital Dictionaries", Journal of the Text Encoding Initiative 2012(3).](https://jtei.revues.org/522)
+
+Issue 3 | November 2012 : TEI and Linguistics
 TEI Guidelines: Dictionaries; Geographical data (several modules) 
 
 ## Further reading
 * Ore, Espen S., “Document markup - Why? How?”, Historical Social Research, 37 (2012) 3
 * Trippel, Thorsten. „The Lexicon Graph Model: A Generic Model for Multimodal Lexicon Development“. Diss., Bielefeld University, 2006.
-
