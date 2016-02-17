@@ -21,7 +21,7 @@ In the final part of the session, some advanced applications with the annotated 
 
 * Mark Depauw and Bart Van Beek (2009), “People in Greek Documentary Papyri. First Results of a Research Project.” _Journal of Juristic Papyrology_ 39, pp. 31-47. Available: http://www.trismegistos.org/ref/depauw_vanbeek.pdf
 * Tom Elliott and Sean Gillies, “Digital Geography and Classics”, _Digital Humanities Quarterly_, 2009 3.1, Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html 
-* David Nadeau (2007), "A survey of named entity recognition and classification", _Linguisticae Investigationes_. Available: http://brown.cl.uni-heidelberg.de/~sourjiko/NER_Literatur/survey.pdf 
+* David Nadeau (2007), "A survey of named entity recognition and classification", _Linguisticae Investigationes_. Available: http://www.islab.ece.ntua.gr/attachments/article/71/NER-SURVEY.pdf
 
 **Further reading**
 
