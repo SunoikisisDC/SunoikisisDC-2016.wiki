@@ -31,6 +31,7 @@ In the final part of the session, some advanced applications with the annotated 
 * Ryan Horne, “Beyond Maps as Images at the Ancient World Mapping Center”, _ISAW Papers_ 7.9 (2014). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/horne/ 
 * For general linked open data projects and more bibliography, see other papers in:
   *  Thomas Elliott, Sebastian Heath and John Muccigrosso (eds.), _Current Practice in Linked Open Data for the Ancient World_, ISAW Papers 7 (2014). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/
+ * Tim Berners-Lee, Linked Open Data in the W3. Available: https://www.w3.org/DesignIssues/LinkedData.html 
 
 **Essay title**
 
