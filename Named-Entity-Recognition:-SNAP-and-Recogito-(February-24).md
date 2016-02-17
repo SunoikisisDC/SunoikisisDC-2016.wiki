@@ -47,3 +47,36 @@ As a possible assignment, the students will have to create their own small datas
 1. Annotate roughly 50-100 placenames in text or as many placenames on a map as you can (ideally 15-30). NB: follow the Annotation Principles carefully 
 1. Work through the names you have annotated, and georesolve or flag as many as you can (ideally at least half of them). NB: follow the beginner’s tutorial carefully
 1. **Optional**: Look at the maps, document stats and other visualizations in Recogito for the material you have added. Try downloading the geodata as a CSV file, and visualize it in QGIS following the tutorial provided. What can you learn from the data you have annotated?
+
+
+##Recogito QGIS Tutorial (By Leif Isaksen)
+ 
+This tutorial is intended to give a flavour of the potential of Recogito download data within a GIS system. It is not intended to be exhaustive or specific to QGIS.
+
+**Preparation:**
+
+1. If necessary, download and install QGIS
+1. Download your chosen CSV file from Recogito:
+1. Within QGIS, activate the OpenLayers and Qgis2threejs plugins and ensure they are up to date.
+
+**Add base layer:**
+
+1. Create a New Project in QGIS. (Project | New )
+1. Change the canvas unit to metres (Project | Project Properties…)
+1. Add an aerial base layer map (Web | OpenLayers plugin | MapQuest | MapQuest Open Aerial )
+
+**Load Recogito data:**
+
+1. Add a csv file to the project (Layer | Add Delimited Text Layer…)
+1. Select the Bordeaux itinerary file and ensure the delimiters are set correctly, that the first line has field names and that the x and y values represent longitude (E-W) and latitude (N-S) respectively.
+1. Select EPSG:4326 CRS system
+You should now see the places on the map.
+
+**Symbolize the data.**
+
+1. Double-click the layer (or right-click| properties)
+1. In the Labels tab select Label this Layer with, and select the toponym field
+1. In the Style tab, change the Single Symbol drop down menu to Categorized
+1. Under Column select tags
+1. Click Classify. You will now see that each kind of tag entry has been assigned a color. QGIS cannot separate out tags so you will need to color-code multiple entries the same, or you can use filtering to create individual layers for each type of feature.
+1. Choose an individual feature class and change it by double-clicking on the symbol or selecting change…. You can change multiple features at once. Try representing different categories in different styles. Experiment with different combinations of colour and shape.
