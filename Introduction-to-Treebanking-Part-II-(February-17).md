@@ -2,6 +2,7 @@
 
 Giuseppe G.A. Celano (University of Leipzig) 
 
+* No slides, but live demo (see live broadcast)
 * [Live Broadcast](http://www.youtube.com/watch?v=2z2oxu8OMqQ)
 
 ***
