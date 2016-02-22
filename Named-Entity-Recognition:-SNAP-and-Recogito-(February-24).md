@@ -3,6 +3,11 @@ February 24, 2016: 17h00-18h15 CET
 
 Gabriel Bodard (ICS London) and Chiara Palladino (University of Bari and Leipzig)
 
+* Slides
+* [Live Broadcast](http://www.youtube.com/watch?v=etIS7axllvY)
+
+***
+
 **Aim of the session**
 
 This session aims to provide a framework about manual techniques of Named Entity Recognition, focusing on two particular categories peculiar: personal names and place-names. The lesson will especially focus on manual annotation on ancient sources, presenting two in-development interfaces created for this purpose, SNAP (for personal names) and Recogito (for place-names). The teachers will introduce the theoretical framework of these projects within the larger contexts of prosopography and geography, then a practical introduction to Recogito will be presented: it will be illustrated how to annotate place-names on ancient texts and maps from the Pelagios database (either in English or in other languages); then, the process of geotagging will be presented and analyzed in depth, to show how to associate a simple annotated name with a place on the map.    
