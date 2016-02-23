@@ -17,10 +17,11 @@ In the final part of the session, some advanced applications with the annotated 
 **Outline of the class**
 
 1. Introduction to NER (15 min)
+1. The Pelagios project (5 min)
 1. The SNAP:DRGN project (10 min)
 1. Pelagios and Recogito practical session (20 min)
 1. What can you do with geotagged data? (15 min)
-1. Exercise (15 min)
+1. Exercise (10 min)
 
 **Required reading**
 
