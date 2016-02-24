@@ -3,7 +3,7 @@ February 24, 2016: 17h00-18h15 CET
 
 Gabriel Bodard (ICS London) and Chiara Palladino (University of Bari and Leipzig)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/04_4thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=etIS7axllvY)
 
 ***
