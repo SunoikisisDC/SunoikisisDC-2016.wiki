@@ -1,6 +1,8 @@
 ## Encoding of Ancient Texts (March 2)
 
 Federico Aurora (University of Oslo), Gabriel Bodard (University of London), and Simona Stoyanova (King's College London)
+* [Slides]
+* [Live Broadcast](http://www.youtube.com/watch?v=-Du8gkFxcX8)
 
 ***
 
