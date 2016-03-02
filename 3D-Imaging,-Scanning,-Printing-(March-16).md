@@ -22,6 +22,11 @@ POLLEFEYS, M., VAN GOOL, L. J., VERGAUWEN, M., CORNELIS, K., VERBIEST, F., AND T
 Available: http://www.cartesia.es/geodoc/isprs2004/comm5/papers/586.pdf
 Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
 
+Resources on 3D printing:
+http://www.instructables.com/id/How-To-3D-Printing/
+http://3dprintingindustry.com/3d-printing-basics-free-beginners-guide/
+http://www.3ders.org/3d-printing-basics.html
+
 Essay title:
 Discuss the advantages and limitations of 3D digitization and printing. Is 3D digitization simply a different method of digitization or does it affect our research methodology? How does it convey more information about the artifact? Could they enhance its contextualization?
 
