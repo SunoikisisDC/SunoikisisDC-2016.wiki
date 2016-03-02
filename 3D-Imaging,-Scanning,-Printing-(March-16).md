@@ -24,7 +24,9 @@ Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotese
 
 Resources on 3D printing:
 http://www.instructables.com/id/How-To-3D-Printing/
+
 http://3dprintingindustry.com/3d-printing-basics-free-beginners-guide/
+
 http://www.3ders.org/3d-printing-basics.html
 
 Essay title:
