@@ -23,6 +23,7 @@ Available: http://www.cartesia.es/geodoc/isprs2004/comm5/papers/586.pdf
 Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
 
 Resources on 3D printing:
+
 http://www.instructables.com/id/How-To-3D-Printing/
 
 http://3dprintingindustry.com/3d-printing-basics-free-beginners-guide/
