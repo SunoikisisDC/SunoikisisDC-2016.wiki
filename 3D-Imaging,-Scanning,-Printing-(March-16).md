@@ -54,11 +54,11 @@ download and install http://www.meshmixer.com/download.html
 Class outline:
 
 Overview of 3D imaging methods (15 min)
-the main types of scanning (volumetric, surface, 2.5D, etc.)
+the main types of scanning
 benefits, weaknesses, cost
 scale
 research value
-Laser scanning (EB) (15 minutes)
+Laser scanning. Real-time scanning and 3D digitization of epigraphic squeezes  (EB) (15 minutes)
 3D printing (Sara Gonzalez, Assistant University Library, Marston Science Library, University of Florida) (15 minutes)
 Photogrammetry (VV) (20 minutes including exercise)
 exercise (see handout)
