@@ -2,4 +2,4 @@
 * [SunoikisisDC 2016 - 2nd Common Session, February 10, 2016: Introduction to Treebanking Part I (Giuseppe G.A. Celano and Dag Haug)](https://www.youtube.com/watch?v=Btk5UX-fsOY)
 * [SunoikisisDC 2016 - 3rd Common Session, February 17, 2016: Introduction to Treebanking Part II (Giuseppe G.A. Celano)](https://www.youtube.com/watch?v=2z2oxu8OMqQ)
 * [SunoikisisDC 2016 - 4th Common Session, February 24, 2016: Named Entity Recognition: SNAP and Recogito (Gabriel Bodard and Chiara Palladino)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Named-Entity-Recognition:-SNAP-and-Recogito-%28February-24%29)
-* [SunoikisisDC 2016 - 5th Common Session, March 2: Encoding of Ancient Texts (Leiden, EpiDoc, EAGLE, SoSOL) (Federico Aurora, Gabriel Bodard, and Simona Stoyanova)[https://youtu.be/-Du8gkFxcX8]
+* [SunoikisisDC 2016 - 5th Common Session, March 2: Encoding of Ancient Texts (Leiden, EpiDoc, EAGLE, SoSOL) (Federico Aurora, Gabriel Bodard, and Simona Stoyanova)](https://youtu.be/-Du8gkFxcX8)
