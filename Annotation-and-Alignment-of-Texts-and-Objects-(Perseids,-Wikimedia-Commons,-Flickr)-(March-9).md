@@ -16,13 +16,13 @@ In this session we will look at practices for annotating and aligning text, imag
 
 ### Assignments
 Try to do one of the following
-1. 
+1. Identify and align an image
     * create an account in Wikimedia Commons
     * take a photo of an inscription you like in [this category](https://commons.wikimedia.org/wiki/Category:Not_yet_identified_by_EDH)
     * read the text and eventually the metadata, search for it in [EAGLE portal](http://www.eagle-network.eu/), using either the text or the image search.
     * if you find it edit the Wikimedia Commons page entering the link to the database where more information can be found (take it from “Original Source” on the EAGLE record), if possible according to [these wiki-templates](https://commons.wikimedia.org/wiki/Category_talk:Media_contributed_by_EAGLE)
     * categories for the main references, e.g. AE or CIL identifiers following the format already in use in Wikimedia Commons for [CIL](https://commons.wikimedia.org/wiki/Category:Corpus_Inscriptionum_Latinarum) and [AE](https://commons.wikimedia.org/wiki/Category:Ann%C3%A9e_%C3%89pigraphique)
-2.
+2. Enter a translation and align it to a text
     * Enter a translation of an inscription in the [EAGLE Mediawiki](http://www.eagle-network.eu/wiki), following the Guidelines in the wiki, making sure you enter the identifiers.
 
 ### Lecture notes
