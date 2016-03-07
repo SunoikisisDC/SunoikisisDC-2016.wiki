@@ -16,6 +16,7 @@ In this session we will look at practices for annotating and aligning text, imag
 
 ### Assignments
 Try to do one of the following
+
 1. Identify and align an image
     * create an account in Wikimedia Commons
     * take a photo of an inscription you like in [this category](https://commons.wikimedia.org/wiki/Category:Not_yet_identified_by_EDH)
