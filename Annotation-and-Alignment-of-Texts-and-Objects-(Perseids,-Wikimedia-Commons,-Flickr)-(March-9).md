@@ -44,3 +44,6 @@ This part will look at some cases of alignment and identification
     * Unidentified photos in Wikimedia Commons
     * Availability via common protocols for reuse in project, e.g. via IIIF for better alignment
 4. Flickr image annotation (GB/MCB) (15-20 min)
+    * theory and possibilities
+    * case study, Mediaeval Latin manuscripts
+    * the exercise/practice for remote students
