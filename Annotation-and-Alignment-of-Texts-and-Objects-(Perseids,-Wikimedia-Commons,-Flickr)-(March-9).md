@@ -5,13 +5,14 @@ Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Bucki
 ***
 
 ### Common session plan
-Overview of annotation and alignment (GB) (10 minutes)
-Perseids image/text alignment (MCB/TB) (15-20 min)
-EAGLE Wikimedia Commons identification/annotation (PL) (15-20 min)
-Flickr image annotation (GB/MCB) (15-20 min)
 
+* Overview of annotation and alignment (GB) (10 minutes)
+* Perseids image/text alignment (MCB/TB) (15-20 min)
+* EAGLE Wikimedia Commons identification/annotation (PL) (15-20 min)
+* Flickr image annotation (GB/MCB) (15-20 min)
 
 ### Overview
+
 In this session we will look at practices for annotating and aligning text, image and object information. We will see examples of projects where annotating and aligning have been useful, exploring why to annotate images and texts and why to align datasets.
 
 ### Readings:
