@@ -14,6 +14,11 @@ Flickr image annotation (GB/MCB) (15-20 min)
 ### Overview
 In this session we will look at practices for annotating and aligning text, image and object information. We will see examples of projects where annotating and aligning have been useful, exploring why to annotate images and texts and why to align datasets.
 
+### Readings:
+* Baumann, R. (2013), “The Son of Suda On-Line.” In Mahony/Dunn (Eds.), The Digital Classicist 2013. The Institute of Classical Studies, University of London. Available: http://ryanfb.github.io/papers-BICS/sosol-bics-draft.pdf
+* Bigi, F. (2014), “Towards an EAGLE Standard in Translating Inscriptions.” In: Orlandi/Santucci/Casarosa/Liuzzo (Eds.), Information Technologies for Epigraphy and Cultural Heritage. Proceedings of the First EAGLE International Conference. Roma, pp. 167–178. Available: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf 
+* Tarte, Ségolène (2011), “Digitizing the act of papyrological interpretation: negotiating spurious exactitude and genuine uncertainty.” Literary and Linguistic Computing 26.3, pp. 349-358. Available: http://llc.oxfordjournals.org/content/26/3/349.full
+
 ### Assignments
 Try to do one of the following
 
