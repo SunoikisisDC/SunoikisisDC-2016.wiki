@@ -38,6 +38,10 @@ In this session we will look at practices for annotating and aligning text, imag
 
 **Flickr:** see https://docs.google.com/document/d/1G_Npie5Pyv4viRFgjPo4ZWQOmgR9iOXTN9-w1qrsRW8
 
+### Essay question
+
+* ...
+
 ### Lecture notes
 1. Overview of annotation and alignment (GB) (10 minutes)
 2. Perseids image/text alignment (MCB/TB) (15-20 min)
