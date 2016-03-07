@@ -40,7 +40,8 @@ Using your cellphone, tablet or digital camera, take 20–40 photographs of a sm
 
 ###Preparation:
 
-create an account on http://www.123dapp.com/catch
+create an account on https://www.123dapp.com/gopremium (select the FREE option)
+download and install http://www.123dapp.com/catch (on windows desktop, or apple, android and windows smartphones and tablets. There is no option for apple desktop)
 download and install http://www.meshmixer.com/download.html
 
 ---
