@@ -14,15 +14,15 @@ This session will introduce you to a range of methods for digitally scanning or 
 
 ###Further reading:
 
-* BARMPOUTIS, A., BOZIA, E., & FORTUNA, D. (2015). “Interactive 3D Digitization, Retrieval, and Analysis of Ancient Sculptures, Using Infrared Depth Sensors for Mobile Devices.” In Universal Access in Human-Computer Interaction. Access to the Human Environment and Culture. 3-11. 
+* Barmpoutis, A., BOZIA, E., & FORTUNA, D. (2015). “Interactive 3D Digitization, Retrieval, and Analysis of Ancient Sculptures, Using Infrared Depth Sensors for Mobile Devices.” In Universal Access in Human-Computer Interaction. Access to the Human Environment and Culture. 3-11. 
 * Ryan Baumann, Dorothy Carr Porter and W. Brent Seales (2008), “The Use of MicroCT in the Study of Archaeological Artefacts.” 9th International Art Conference in Jerusalem on Non-destructive Investigation and Analysis. Available: http://rfbaumann.com/papers/Israel-EDUCE.pdf
-* BÖHLER, W., & MARBS, A. (2004). “3D scanning and photogrammetry for heritage recording: a comparison.” In Proceedings of the 12th International Conference on Geoinformatics. 291-298. 
-* LANDON, G. V. AND SEALES, W. B. (2006). “Petroglyph digitization:enabling cultural heritage scholarship.” Machine Vision and Applications 17. 361–371. 
-* MALZBENDER, T., GELB, D., AND WOLTERS, H. (2001). “Polynomial texture maps. In Computer Graphics”. In Proceedings of ACM Siggraph. 519-528. 
-* PAVLIDIS, G., KOUTSOUDIS, A., ARNAOUTOGLOU, F., TSIOUKAS, V., & CHAMZAS, C. (2007). “Methods for 3D digitization of cultural heritage.” Journal of cultural heritage 8(1). 93-98. 
-* POLLEFEYS, M., VAN GOOL, L. J., VERGAUWEN, M., CORNELIS, K., VERBIEST, F., AND TOPS, J. (2001). “Image-based 3D acquisition of archaeological heritage and applications.” In Proceedings of the 2001 conference on Virtual reality, archeology, and cultural heritage. 255–262.
+* Böhler, W., & MARBS, A. (2004). “3D scanning and photogrammetry for heritage recording: a comparison.” In Proceedings of the 12th International Conference on Geoinformatics. 291-298. 
 * R. Kadobayashi et al. (2004), “Comparison and Evaluation of Laser Scanning and Photogrammetry and Their Combined Use for Digital Recording of Cultural Heritage.” ISPRS Congress, pp. 401-07. Available: http://www.cartesia.es/geodoc/isprs2004/comm5/papers/586.pdf
-* Schenk (2005), "Introduction to Photogrammetry." Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
+* Landon, G. V. AND Seales, W. B. (2006). “Petroglyph digitization:enabling cultural heritage scholarship.” Machine Vision and Applications 17. 361–371. 
+* Malzbender, T., GELB, D., AND WOLTERS, H. (2001). “Polynomial texture maps. In Computer Graphics”. In Proceedings of ACM Siggraph. 519-528. 
+* Pavlidis, G., KOUTSOUDIS, A., ARNAOUTOGLOU, F., TSIOUKAS, V., & CHAMZAS, C. (2007). “Methods for 3D digitization of cultural heritage.” Journal of cultural heritage 8(1). 93-98. 
+* Pollefeys, M., VAN GOOL, L. J., VERGAUWEN, M., CORNELIS, K., VERBIEST, F., AND TOPS, J. (2001). “Image-based 3D acquisition of archaeological heritage and applications.” In Proceedings of the 2001 conference on Virtual reality, archeology, and cultural heritage. 255–262.
+* T. Schenk (2005), "Introduction to Photogrammetry." Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
 
 ###Resources on 3D printing:
 
