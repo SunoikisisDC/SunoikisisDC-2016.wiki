@@ -16,13 +16,16 @@ Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Bucki
 
 In this session we will look at practices for annotating and aligning text, image and object information. We will see examples of projects where annotating and aligning have been useful, exploring why to annotate images and texts and why to align datasets.
 
-### Readings
+### Required readings
 * Baumann, R. (2013), “The Son of Suda On-Line.” In Mahony/Dunn (Eds.), The Digital Classicist 2013. The Institute of Classical Studies, University of London. Available: http://ryanfb.github.io/papers-BICS/sosol-bics-draft.pdf
 * Bigi, F. (2014), “Towards an EAGLE Standard in Translating Inscriptions.” In: Orlandi/Santucci/Casarosa/Liuzzo (Eds.), Information Technologies for Epigraphy and Cultural Heritage. Proceedings of the First EAGLE International Conference. Roma, pp. 167–178. Available: http://www.eagle-network.eu/wp-content/uploads/2015/01/Paris-Conference-Proceedings.pdf 
 * Tarte, Ségolène (2011), “Digitizing the act of papyrological interpretation: negotiating spurious exactitude and genuine uncertainty.” Literary and Linguistic Computing 26.3, pp. 349-358. Available: http://llc.oxfordjournals.org/content/26/3/349.full
 
+### Further readings
+* On Perseids see http://sites.tufts.edu/perseids/publications/publications-and-presentations/
+
 ### Assignments
-Try to do one of the following
+**EAGLE:** Try to do one of the following
 
 1. Identify and align an image
     * create an account in Wikimedia Commons
@@ -32,6 +35,8 @@ Try to do one of the following
     * categories for the main references, e.g. AE or CIL identifiers following the format already in use in Wikimedia Commons for [CIL](https://commons.wikimedia.org/wiki/Category:Corpus_Inscriptionum_Latinarum) and [AE](https://commons.wikimedia.org/wiki/Category:Ann%C3%A9e_%C3%89pigraphique)
 2. Enter a translation and align it to a text
     * Enter a translation of an inscription in the [EAGLE Mediawiki](http://www.eagle-network.eu/wiki), following the Guidelines in the wiki, making sure you enter the identifiers.
+
+**Flickr:** see https://docs.google.com/document/d/1G_Npie5Pyv4viRFgjPo4ZWQOmgR9iOXTN9-w1qrsRW8
 
 ### Lecture notes
 1. Overview of annotation and alignment (GB) (10 minutes)
