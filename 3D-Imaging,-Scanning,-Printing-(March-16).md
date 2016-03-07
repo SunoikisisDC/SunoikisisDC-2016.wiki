@@ -22,7 +22,7 @@ This session will introduce you to a range of methods for digitally scanning or 
 * PAVLIDIS, G., KOUTSOUDIS, A., ARNAOUTOGLOU, F., TSIOUKAS, V., & CHAMZAS, C. (2007). “Methods for 3D digitization of cultural heritage.” Journal of cultural heritage 8(1). 93-98. 
 * POLLEFEYS, M., VAN GOOL, L. J., VERGAUWEN, M., CORNELIS, K., VERBIEST, F., AND TOPS, J. (2001). “Image-based 3D acquisition of archaeological heritage and applications.” In Proceedings of the 2001 conference on Virtual reality, archeology, and cultural heritage. 255–262.
 * R. Kadobayashi et al. (2004), “Comparison and Evaluation of Laser Scanning and Photogrammetry and Their Combined Use for Digital Recording of Cultural Heritage.” ISPRS Congress, pp. 401-07. Available: http://www.cartesia.es/geodoc/isprs2004/comm5/papers/586.pdf
-* Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
+* Schenk (2005), "Introduction to Photogrammetry." Available: http://libvolume3.xyz/civil/btech/semester7/photogrammetryandremotesensing/photogrammetry/photogrammetrynotes1.pdf
 
 ###Resources on 3D printing:
 
