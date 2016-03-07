@@ -29,6 +29,7 @@ Build a model of the Ecclesiasterion of the Temple of Isis in Pompeii using Sket
 
 ####Preparation:
 * Download and install [Sketchup Make](http://www.sketchup.com/download/), selecting the options **“Educational Use”** and **“Sketchup Make”** which will allow you to download the software for free.
+
 ####Instructions:
 * (link to two handouts in Github tba)
 
