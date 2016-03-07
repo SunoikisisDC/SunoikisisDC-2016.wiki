@@ -6,10 +6,11 @@ Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Bucki
 
 ### Common session plan
 
-* Overview of annotation and alignment (GB) (10 minutes)
-* Perseids image/text alignment (MCB/TB) (15-20 min)
-* EAGLE Wikimedia Commons identification/annotation (PL) (15-20 min)
-* Flickr image annotation (GB/MCB) (15-20 min)
+1. Overview of annotation and alignment (GB) (10 minutes)
+1. Perseids image/text alignment (MCB/TB) (15-20 min)
+1. EAGLE Wikimedia Commons identification/annotation (PL) (15-20 min)
+1. Flickr image annotation (GB/MCB) (15-20 min)
+1. Exercise
 
 ### Overview
 
