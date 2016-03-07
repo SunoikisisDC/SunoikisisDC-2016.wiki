@@ -40,7 +40,7 @@ In this session we will look at practices for annotating and aligning text, imag
 
 ### Essay question
 
-* Discuss with reference to at least two of the projects seen today, the value of annotation or alignment of textual features for research.
+* Discuss with reference to at least two projects, the value of annotation or alignment of textual features for research.
 
 ### Lecture notes
 1. Overview of annotation and alignment (GB) (10 minutes)
