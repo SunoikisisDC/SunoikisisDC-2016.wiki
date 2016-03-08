@@ -3,6 +3,8 @@ March 23, 2016: 17h00-18h15 CET
 
 Valeria Vitale (King's College London) and Gabriel Bodard (ICS London)
 
+***
+
 ###Summary
 
 This session will introduce the principles of 3D modelling and computer aided design (CAD) for archaeological heritage, especially the importance of transparency and documentation as requirements for academic seriousness in 3D research. We shall give an overview of one simple software application (Sketchup Make) and give students an exercise to build and document an ancient building for further discussion.
