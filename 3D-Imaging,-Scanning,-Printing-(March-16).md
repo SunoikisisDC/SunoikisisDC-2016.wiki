@@ -1,4 +1,5 @@
-## 3D Scanning and Imaging (March 16), 2016, 17h–18h15 CET
+## 3D Scanning and Imaging
+March 16, 2016: 17h00-18h15 CET
 
 Eleni Bozia (University of Florida), Sara Gonzalez (Florida), Valeria Vitale (King’s College London)
 
