@@ -1,4 +1,5 @@
-## Introduction to Treebanking Part I (February 10)
+## Introduction to Treebanking Part I
+February 10, 2016: 17h00-18h15 CET
 
 Giuseppe G.A. Celano (University of Leipzig) and Dag Haug (University of Oslo)
 
