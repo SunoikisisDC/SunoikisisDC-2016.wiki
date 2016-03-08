@@ -1,4 +1,5 @@
-## Introduction to Treebanking Part II (February 17)
+## Introduction to Treebanking Part II
+February 17, 2016: 17h00-18h15 CET
 
 Giuseppe G.A. Celano (University of Leipzig) 
 
