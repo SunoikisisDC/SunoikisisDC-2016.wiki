@@ -2,7 +2,7 @@
 
 Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Buckingham (Tufts University), and Pietro Liuzzo (University of Heidelberg)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/06_6thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=R7QLpdGqUtc)
 
 ***
