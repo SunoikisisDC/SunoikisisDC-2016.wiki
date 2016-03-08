@@ -2,6 +2,9 @@
 
 Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Buckingham (Tufts University), and Pietro Liuzzo (University of Heidelberg)
 
+* Slides
+* [Live Broadcast](http://www.youtube.com/watch?v=R7QLpdGqUtc)
+
 ***
 
 ### Common session plan
