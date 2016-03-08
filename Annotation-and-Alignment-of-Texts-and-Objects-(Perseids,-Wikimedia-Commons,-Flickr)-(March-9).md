@@ -1,4 +1,5 @@
-## Annotation and Alignment of Texts and Objects (Perseids, Wikimedia Commons, Flickr) (March 9)
+## Annotation and Alignment of Texts and Objects (Perseids, Wikimedia Commons, Flickr)
+March 9, 2016: 17h00-18h15 CET
 
 Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Buckingham (Tufts University), and Pietro Liuzzo (University of Heidelberg)
 
