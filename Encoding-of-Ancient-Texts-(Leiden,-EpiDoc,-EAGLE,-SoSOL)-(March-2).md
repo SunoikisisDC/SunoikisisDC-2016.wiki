@@ -1,4 +1,5 @@
-## Encoding of Ancient Texts (Leiden, EpiDoc, EAGLE, SoSOL) (March 2)
+## Encoding of Ancient Texts (Leiden, EpiDoc, EAGLE, SoSOL)
+March 2, 2016: 17h00-18h15 CET
 
 Federico Aurora (University of Oslo), Gabriel Bodard (University of London), and Simona Stoyanova (King's College London)
 * [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/05_5thCommonSession.pdf)
