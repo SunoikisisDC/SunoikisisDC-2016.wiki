@@ -1,4 +1,5 @@
-## Introduction to the Course (February 3)
+## Introduction to the Course
+February 3, 2016: 17h00-18h15 CET
 
 Monica Berti (University of Leipzig)
 
