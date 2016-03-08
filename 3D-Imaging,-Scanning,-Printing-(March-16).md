@@ -1,8 +1,8 @@
-##Sunoikisis Digital Classics 2016
-##Session 7: 3D Scanning and Imaging
-March 16, 2016, 17h–18h15 CET
+## 3D Scanning and Imaging (March 16), 2016, 17h–18h15 CET
 
 Eleni Bozia (University of Florida), Sara Gonzalez (Florida), Valeria Vitale (King’s College London)
+
+***
 
 ###Summary:
 This session will introduce you to a range of methods for digitally scanning or imaging heritage objects and artefacts in 3D as well as 3D printing and discuss the research potential of these approaches for the study of antiquity and archaeology. We shall present both broad overview and some concrete case studies, and students will have the opportunity to practice imaging objects using free software apps and the cameras in their own portable devices.
