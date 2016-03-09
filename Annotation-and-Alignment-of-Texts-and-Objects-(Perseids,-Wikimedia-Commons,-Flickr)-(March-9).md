@@ -3,7 +3,7 @@ March 9, 2016: 17h00-18h15 CET
 
 Marie-Claire Beaulieu (Tufts University), Gabriel Bodard (ICS London), Tim Buckingham (Tufts University), and Pietro Liuzzo (University of Heidelberg)
 
-* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/06_6thCommonSession.pdf)
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/06_6thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=R7QLpdGqUtc)
 
 ***
