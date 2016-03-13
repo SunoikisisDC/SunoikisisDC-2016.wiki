@@ -2,6 +2,8 @@
 March 16, 2016: 17h00-18h15 CET
 
 Eleni Bozia (University of Florida), Sara Gonzalez (Florida), Valeria Vitale (King’s College London)
+* Slides
+* [Live Broadcast](http://www.youtube.com/watch?v=bUbd9uaRs_A)
 
 ***
 
