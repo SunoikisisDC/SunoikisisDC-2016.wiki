@@ -41,6 +41,8 @@ Discuss the advantages and limitations of 3D digitization and printing. Is 3D di
 
 Using your cellphone, tablet or digital camera, take 20–40 photographs of a small object, following the instructions in the handout attached. Remove any photographs that are over- or under-exposed or out of focus, and upload the remainder to the Autodesk 123D Catch app. Edit the resulting 3D object with Meshmixer, and save it as a “collada” format file. Repeat with 2 or 3 objects, improving your technique and comparing the results each time.
 
+* [Exercise handout](https://github.com/valeriavitale/Sunoikisis3D/blob/master/photogrammetryHandout.pdf)
+
 ###Preparation:
 
 create an account on https://www.123dapp.com/gopremium (select the FREE option)
