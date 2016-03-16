@@ -4,4 +4,4 @@
 * [SunoikisisDC 2016 - 4th Common Session, February 24, 2016: Named Entity Recognition: SNAP and Recogito (Gabriel Bodard and Chiara Palladino)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Named-Entity-Recognition:-SNAP-and-Recogito-%28February-24%29)
 * [SunoikisisDC 2016 - 5th Common Session, March 2, 2016: Encoding of Ancient Texts (Leiden, EpiDoc, EAGLE, SoSOL) (Federico Aurora, Gabriel Bodard, and Simona Stoyanova)](https://youtu.be/-Du8gkFxcX8)
 * [SunoikisisDC 2016 - 6th Common Session, March 9, 2016: Annotation and Alignment of Texts and Objects (Perseids, Wikimedia Commons, Flickr) (Marie-Claire Beaulieu, Gabriel Bodard, and Pietro Liuzzo)](https://www.youtube.com/watch?v=R7QLpdGqUtc)
-* [SunoikisisDC 2016 - 7th Common Session, March 16, 2016: 3D Imaging, Scanning, and Printing (Eleni Bozia, Sara Gonzalez, and Valeria Vitale](https://www.youtube.com/watch?v=bUbd9uaRs_A)
+* [SunoikisisDC 2016 - 7th Common Session, March 16, 2016: 3D Imaging, Scanning, and Printing (Eleni Bozia, Sara Gonzalez, and Valeria Vitale)](https://www.youtube.com/watch?v=bUbd9uaRs_A)
