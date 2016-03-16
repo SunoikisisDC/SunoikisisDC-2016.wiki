@@ -28,11 +28,12 @@ This session will introduce the principles of 3D modelling and computer aided de
 Discuss, with reference to one case study, the importance of transparency and documentation in 3D modelling of cultural heritage artefacts.
 
 ###Practical Exercise
-Build a model of the Ecclesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached, and place it in its topographical context in the Google Maps landscape.
+Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sketchup Make, following the details and dimensions given in the handout attached, and place it in its topographical context in the Google Maps landscape.
 
 ####Preparation:
 * Download and install [Sketchup Make](http://www.sketchup.com/download/), selecting the options **“Educational Use”** and **“Sketchup Make”** which will allow you to download the software for free.
 
 ####Instructions:
-* (link to two handouts in Github tba)
+* [Handout with step-by-step instructions](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_3DmodellingExercise.pdf)
+* [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_Ekklesiasterion_documentation.pdf)
 
