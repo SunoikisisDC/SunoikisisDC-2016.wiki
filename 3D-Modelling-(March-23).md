@@ -1,7 +1,7 @@
 ## 3D Modelling
 March 23, 2016: 17h00-18h15 CET
 
-Valeria Vitale (King's College London) and Gabriel Bodard (ICS London)
+Valeria Vitale (King's College London) and Gabriel Bodard (University of London)
 
 ***
 
