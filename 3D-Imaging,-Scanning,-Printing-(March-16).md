@@ -56,6 +56,6 @@ download and install http://www.meshmixer.com/download.html
 ###Class outline:
 
 1. Overview of 3D imaging methods (VV) (15 min)
-2. Laser scanning. (EB) (15 min)
+2. Applications of 3D scanning in Epigraphy and Archaeology. (EB) (15 min)
 3. 3D printing (SG) (15 minutes)
 4. Photogrammetry (VV) (20 minutes)
