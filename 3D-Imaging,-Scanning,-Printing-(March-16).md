@@ -2,7 +2,7 @@
 March 16, 2016: 17h00-18h15 CET
 
 Eleni Bozia (University of Florida), Sara Gonzalez (Florida), Valeria Vitale (King’s College London)
-* Slides
+* [Slides 1](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/07_7thCommonSession.pdf) and Slides 2
 * [Live Broadcast](http://www.youtube.com/watch?v=bUbd9uaRs_A)
 
 ***
