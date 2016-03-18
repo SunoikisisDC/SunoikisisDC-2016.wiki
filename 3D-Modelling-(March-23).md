@@ -11,11 +11,11 @@ This session will introduce the principles of 3D modelling and computer aided de
 
 ###Outline
 
-* Introduction to 3D modelling and some of its applications in classics, archeology and ancient history.
-* Introduction to CAD and overview of relevant projects. Brief analysis of different styles and purposes.
-* The choice of Sketchup and quick overview of other software alternatives.
-* The importance of transparency and the issues with documentation, preservation, publication.
-* Introduction to Sketchup's basic rules and most common tools.
+* Introduction to 3D modelling and some of its applications in classics, archeology and ancient history (15m)
+* Introduction to CAD and overview of relevant projects. Brief analysis of different styles and purposes (10m)
+* The importance of transparency and the issues with documentation, preservation, publication (20m)
+* The choice of Sketchup and quick overview of other software alternatives (10m)
+* Introduction to Sketchup's basic rules and most common tools (20m)
 
 ###Required reading
 * Hugh Denard (2012), “A New Introduction to the London Charter.” In A. Bentkowska-Kafel, D. Baker & H. Denard (eds.) Paradata and Transparency in Virtual Heritage, Digital Research in the Arts and Humanities Series (Ashgate) 57-71. Available: http://www.londoncharter.org/introduction.html
