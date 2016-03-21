@@ -25,7 +25,9 @@ This session will introduce the principles of 3D modelling and computer aided de
 * Diane Favro (2012), “Se non è vero, è ben trovato (If Not True, It Is Well Conceived): Digital Immersive Reconstructions of Historical Environments.” Journal of the Society of Architectural Historians 71.3, pp. 273-77. Available:   http://www.jstor.org/stable/10.1525/jsah.2012.71.3.273
 
 ###Further reading
-* Hermon, S. (2008). “Reasoning in 3D: a critical appraisal of the role of 3D modelling and virtual reconstructions in archaeology.” in Beyond Illustration: 2D and 3D Technologies as Tools for Discovery in Archaeology, BAR International Series, 36-45. Available: http://archive1.village.virginia.edu/spw4s/Beyond/BAR/Hermon.pdf
+* Denard, H., Salvatori, E., & Simi, M. “Learning by building in Second Life: reflections on interdisciplinary and international experiences” in Giovanni Vincenti & James Braman (eds) _Multi-User Virtual Environments for the Classroom: Practical Approaches to Teaching in Virtual Worlds_ (IGI Global, 2011), 134-158: http://eprints.adm.unipi.it/1219/1/LearningbyBuilding.pdf
+* Hermon, S. (2008). “Reasoning in 3D: a critical appraisal of the role of 3D modelling and virtual reconstructions in archaeology.” in _Beyond Illustration: 2D and 3D Technologies as Tools for Discovery in Archaeology,_ BAR International Series, 36-45. Available: http://archive1.village.virginia.edu/spw4s/Beyond/BAR/Hermon.pdf
+* Beacham et al., Theatron 3 Final Report: http://www.theatron3.cch.kcl.ac.uk/fileadmin/templates/main/THEATRON_Final_Report.pdf
 
 ###Essay title
 Discuss, with reference to one case study, the importance of transparency and documentation in 3D modelling of cultural heritage artefacts.
@@ -39,4 +41,3 @@ Build a model of the Ekklesiasterion of the Temple of Isis in Pompeii using Sket
 ####Instructions:
 * [Handout with step-by-step instructions](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_3DmodellingExercise.pdf)
 * [PDF with photographic and other documentation for the Ekklesiasterion](https://github.com/SunoikisisDC/SunoikisisDC-2016/raw/master/SunoikisisDC2016_SummerSemester_Slides/08_Ekklesiasterion_documentation.pdf)
-
