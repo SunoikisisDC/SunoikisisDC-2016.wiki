@@ -3,6 +3,9 @@ March 23, 2016: 17h00-18h15 CET
 
 Valeria Vitale (King's College London) and Gabriel Bodard (University of London)
 
+* Slides
+* [Live Broadcast](https://www.youtube.com/watch?v=jVtDeC0qUAk)
+
 ***
 
 ###Summary
