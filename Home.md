@@ -23,7 +23,7 @@
 5. [Encoding of Ancient Texts (March 2)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Encoding-of-ancient-texts-%28Leiden,-EpiDoc,-EAGLE,-SoSOL%29-%28March-2%29)
 6. [Annotation and Alignment of Texts and Objects (March 9)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-and-alignment-of-texts-and-objects-%28Perseids,-Wikimedia-Commons,-Flickr%29-%28March-9%29)
 7. [3D Imaging, Scanning, Printing (March 16)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Imaging,-Scanning,-Printing-%28March-16%29)
-8. [3D Modelling for Cultural Heritage (March 23)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Modelling-%28March-23%29)
+8. [3D Modelling for Cultural Heritage (March 23)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Modelling-for-Cultural-Heritage-%28March-23%29)
 9. [Treebanking Euripides’ Helen (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Treebanking-Euripides%E2%80%99-Helen-%28March-30%29)
 10. [Inscriptions in Lucian’s True History (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Inscriptions-in-Lucian%E2%80%99s-True-History-%28April-6%29)
 11. [Odyssey: Named Entities Annotation, Translation Alignment (April 13)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-13%29)
