@@ -24,7 +24,7 @@
 6. [Annotation and Alignment of Texts and Objects (March 9)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-and-alignment-of-texts-and-objects-%28Perseids,-Wikimedia-Commons,-Flickr%29-%28March-9%29)
 7. [3D Imaging, Scanning, Printing (March 16)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Imaging,-Scanning,-Printing-%28March-16%29)
 8. [3D Modelling for Cultural Heritage (March 23)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Modelling-for-Cultural-Heritage-%28March-23%29)
-9. [Treebanking Euripides’ Helen (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Treebanking-Euripides%E2%80%99-Helen-%28March-30%29)
+9. [Representations of Helen: pedagogical and logistical issues (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Representations-of-Helen:-pedagogical-and-logistical-issues-(March-30))
 10. [Inscriptions in Lucian’s True History (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Inscriptions-in-Lucian%E2%80%99s-True-History-%28April-6%29)
 11. [Odyssey: Named Entities Annotation, Translation Alignment (April 13)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-13%29)
 12. [Students Presentation (University of Florida) (April 20)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Students-Presentation-%28University-of-Florida%29-%28April-20%29)
