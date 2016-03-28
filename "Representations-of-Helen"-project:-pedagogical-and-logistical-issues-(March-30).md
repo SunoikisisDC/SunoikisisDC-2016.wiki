@@ -1,4 +1,4 @@
-## Representations of Helen: pedagogical and logistical issues (March 30)
+## "Representations of Helen" project: pedagogical and logistical issues (March 30)
 
 March 30, 2016: 17h00-18h15 CET
 
