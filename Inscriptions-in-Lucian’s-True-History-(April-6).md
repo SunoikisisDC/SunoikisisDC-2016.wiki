@@ -26,4 +26,5 @@ Lucian's _Verae Historiae_, _True History_ I and II, in greek and/or translation
 - David Bamman, "Intertextuality Beyond Words", blog post February 17, 2014 [Read online or download](http://tesserae.caset.buffalo.edu/blog/intertextuality-beyond-words-by-david-bamman/) with many references at the end of the post
 - Laurent Coulon, Frederik Elwert, Emmanuelle Morlock et al. (2015), "Towards a TEI compliant interchange format for Ancient Egyptian-Coptic textual resources", Communication to the Annual Meeting of the TEI Consortium: Connect, Animate, Innovate, Lyon october 2015, [View online or download](http://orbi.ulg.ac.be/handle/2268/187518) (for comparison)
 
-###
+###Essay title
+Explain why the question of metadata and taxonomy is a central one for the study of ancient inscriptions, considering them as communication devices: at the same time archaeological artefacts and texts.
