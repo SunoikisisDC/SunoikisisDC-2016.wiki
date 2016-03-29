@@ -11,7 +11,7 @@ Thus, looking carefully to Lucian's fake inscriptions is a good mean for further
 ###Required reading:
 - Lucian, _Verae Historiae_, _True History_ I and II
     - Perseus Digital library and tools : Work URI: http://data.perseus.org/texts/urn:cts:greekLit:tlg0062.tlg012 with translation = Lucian. Works. with an English Translation by. A. M. Harmon. Cambridge, MA. Harvard University Press. London. William Heinemann Ltd. 1913.1.
-    - Evan Hayes and Stephen Nimis' 2011 edition of the Greek  text with running vocabulary and commentary, Revised edition free for download http://www.faenumpublishing.com/uploads/2/3/9/8/23987979/lucians_a_true_story_-_hayes_and_nimis_aug_2014.pdf
+    - Evan Hayes and Stephen Nimis' 2011 edition of the Greek  text with running vocabulary and commentary, Revised edition [free for download](http://www.faenumpublishing.com/uploads/2/3/9/8/23987979/lucians_a_true_story_-_hayes_and_nimis_aug_2014.pdf)
     - Dickinson College Commentaries, http://dcc.dickinson.edu/lucian-true/introduction
 - a good recent french bilingual edition by A. M. Ozanam, Lucien, Voyages extraordinaires, 2009, http://www.lesbelleslettres.com/livre/?GCOI=22510100074260
 - Emmanuelle Morlock, Eleonora Santin. The Inscription between text and object: The deconstruction of a multifaceted notion with a view of a flexible digital representation. Silvia Orlandi; Raffaella Santucci; Vittore Casarosa; Pietro Liuzzo. First EAGLE International Conference on Information Technologies for Epigraphy and Cultural Heritage, Sep 2014, Paris, France. 2014, Information Technologies for Epigraphy and Cultural Heritage. https://halshs.archives-ouvertes.fr/halshs-01141856
