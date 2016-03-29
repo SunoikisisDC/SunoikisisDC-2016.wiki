@@ -31,11 +31,11 @@ Explain why the question of metadata and taxonomy is a central one for the study
 
 ### Exercise
 As a possible assignment, the students will have to
-1. 1. find the false inscriptions in Lucian's books (searching for them in Greek or in translation)
-1. using the categories as classified on the Eagle Vocabularies page , define the material, object type, type of text characterizing Lucian's inscriptions
-1. 3. search for parallels for texts in the PHI database of Greek Inscriptions or any other on line corpus (for ex. The Inscriptions of Roman Tripolitania, http://inslib.kcl.ac.uk/irt2009/search/search_cat.html, or Monumenta Asiae Minoris Antiqua XI, http://mama.csad.ox.ac.uk/monuments/browse-by-type.html)
-1. 4. search for parallels for inscribed monuments using Flickr or Wikimedia (cf. Sunoikisis DC 2016 Session 6)
-1. 4. Compare the references and parallels (real inscriptions) with Lucian's fake inscriptions
-1. 5. Comment the results !
-1. 6. Optional (additional possibilities)
+1. find the false inscriptions in Lucian's books (searching for them in Greek or in translation) 
+1. using the categories as classified on the [Eagle Vocabularies page](http://www.eagle-network.eu/resources/vocabularies/), define the material, object type, type of text characterizing Lucian's false inscriptions
+1. search for parallels for texts in the [PHI database](http://epigraphy.packhum.org/)of Greek Inscriptions or any other on line corpus, for ex. [The Inscriptions of Roman Tripolitania](http://inslib.kcl.ac.uk/irt2009/search/search_cat.html), or [Monumenta Asiae Minoris Antiqua XI](http://mama.csad.ox.ac.uk/monuments/browse-by-type.html)
+1. search for parallels for inscribed monuments using Flickr or Wikimedia (cf. Sunoikisis DC 2016 Session 6)
+1. Compare the references and parallels (real inscriptions) with Lucian's fake inscriptions
+1. Comment the results !
+1. **Optional** (additional possibilities)
 1. Treebank and mark up Lucian's inscriptions in EpiDoc using Oxygen (cf. Sunoikisis DC 2016 Session 5)
