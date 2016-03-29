@@ -1,5 +1,5 @@
-## Inscriptions in Lucian’s True History (April 6)
+## Inscriptions in Lucian’s True Histories (April 6)
 
-Michèle Brunet (University of Lyon 2) and her Students
+Michèle Brunet (University Lumière Lyon 2) and her Students
 
 ***
