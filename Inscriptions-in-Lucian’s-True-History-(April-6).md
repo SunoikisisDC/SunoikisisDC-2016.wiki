@@ -44,4 +44,4 @@ As a possible assignment, the students will have to
 1. Comment the results !
 
 1. **Optional** (additional possibilities)
-Treebank and mark up Lucian's false inscriptions in EpiDoc using Oxygen (cf. Sunoikisis DC 2016 Session 5)
+Treebank and mark up Lucian's false inscriptions in EpiDoc using Oxygen, cf. [Sunoikisis DC 2016 Session 5](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Encoding-of-Ancient-Texts-(Leiden,-EpiDoc,-EAGLE,-SoSOL)-(March-2)#encoding-of-ancient-texts-leiden-epidoc-eagle-sosol)
