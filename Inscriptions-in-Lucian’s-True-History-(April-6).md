@@ -16,7 +16,7 @@ Lucian's _Verae Historiae_, _True History_ I and II, in greek and/or translation
 - a good recent french bilingual edition by A. M. Ozanam, Lucien, _Voyages extraordinaires_, 2009, [Classiques en poche] (http://www.lesbelleslettres.com/livre/?GCOI=22510100074260)
 
 - Emmanuelle Morlock, Eleonora Santin. The Inscription between text and object: The deconstruction of a multifaceted notion with a view of a flexible digital representation. Silvia Orlandi; Raffaella Santucci; Vittore Casarosa; Pietro Liuzzo. First EAGLE International Conference on Information Technologies for Epigraphy and Cultural Heritage, Sep 2014, Paris, France. 2014, Information Technologies for Epigraphy and Cultural Heritage. [Read on line or download](https://halshs.archives-ouvertes.fr/halshs-01141856)
--Joseph W. Day. Poems on Stone: the inscribed antecedents of Hellenistic Epigram, in P. Bing, J.S. Bruss, Brill's Companion to Hellenistic Epigram: Down to Philip, Brill, 2007, p. 29-47. [Read on line or download] (https://www.academia.edu/1301034/Poems_on_Stone)
+- Joseph W. Day. Poems on Stone: the inscribed antecedents of Hellenistic Epigram, in P. Bing, J.S. Bruss, Brill's Companion to Hellenistic Epigram: Down to Philip, Brill, 2007, p. 29-47. [Read on line or download] (https://www.academia.edu/1301034/Poems_on_Stone)
 - What are Controlled Vocabularies: [Getty Edu publications](http://www.getty.edu/research/publications/electronic_publications/intro_controlled_vocab/what.pdf)
 - EpiDoc: [Vocabulary and Indexing Guidelines](http://www.stoa.org/epidoc/gl/latest/app-allidx.html)
 - Eagle Vocabularies : http://www.eagle-network.eu/resources/vocabularies/
