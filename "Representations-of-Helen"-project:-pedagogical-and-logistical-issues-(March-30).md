@@ -8,11 +8,11 @@ Ryan Fowler (Franklin & Marshall College), Gwen Gruber (The University of Iowa),
 * [Live Broadcast](http://www.youtube.com/watch?v=8K7kVrfdRXo)
 
 ***
-**I. Classics within institutions of the liberal arts in the United states**
+**I. Classics within institutions of the liberal arts in the United States**
 * The nature of the college curriculum (i.e., the major
 accounts for a considerable but not exclusive part of
 an undergraduate’s program of study)
-* The role that a classics programs plays both for
+* The role that a classics program plays both for
 majors and minors and in support of other programs
 * Small programs and their needs
 
@@ -23,9 +23,9 @@ majors and minors and in support of other programs
 * Support for language instruction
 * Adding courses in translation: the Iliad course (adapting online paradigm to LACs)
 
-**IV. The CIC-CHS initiatives**
+**IV. The [CIC](http://www.cic.org)-CHS initiatives**
 * Enabling professors in other disciplines to use works from ancient Greece and Rome
-* New focus on transforming the classroom and alignment with Sunoikisis
+* New focus on transforming the classroom and alignment with [Sunoikisis](http://www.sunoikisis.org)
 
 **V. The Odyssey and Euripides courses**
 * Inter-institutional structure
