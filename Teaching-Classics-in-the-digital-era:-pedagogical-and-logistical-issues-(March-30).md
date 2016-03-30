@@ -4,7 +4,7 @@ March 30, 2016: 17h00-18h15 CET
 
 Ryan Fowler (Franklin & Marshall College), Gwen Gruber (The University of Iowa), J. Matthew Harrington (Tufts University), and Kenny Morrell (Rhodes College and Harvard's CHS)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/09_9thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=8K7kVrfdRXo)
 
 ***
