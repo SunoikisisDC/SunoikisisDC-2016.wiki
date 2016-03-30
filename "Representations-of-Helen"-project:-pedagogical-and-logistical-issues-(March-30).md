@@ -8,7 +8,7 @@ Ryan Fowler (Franklin & Marshall College), Gwen Gruber (The University of Iowa),
 * [Live Broadcast](http://www.youtube.com/watch?v=8K7kVrfdRXo)
 
 ***
-I. Classics within institutions of the liberal arts in the United states
+**I. Classics within institutions of the liberal arts in the United states**
 * The nature of the college curriculum (i.e., the major
 accounts for a considerable but not exclusive part of
 an undergraduate’s program of study)
@@ -16,21 +16,22 @@ an undergraduate’s program of study)
 majors and minors and in support of other programs
 * Small programs and their needs
 
-II. The expanding “market" of the non-traditional student:
+**II. The expanding “market" of the non-traditional student**
 MOOCs and the Heroes course
 
-III. Sunoikisis
+**III. Sunoikisis**
 * Support for language instruction
 * Adding courses in translation: the Iliad course (adapting online paradigm to LACs)
 
-IV. The CIC-CHS initiatives
+**IV. The CIC-CHS initiatives**
 * Enabling professors in other disciplines to use works from ancient Greece and Rome
 * New focus on transforming the classroom and alignment with Sunoikisis
 
-V. The Odyssey and Euripides courses
+**V. The Odyssey and Euripides courses**
 * Inter-institutional structure
 * Digital infrastructure
 * Successes and challenges (with maybe an example of the students’ work)
 * Ideas about where to go from here
 
-VI. Iterative Morphosyntax: Treebanking Pedagogy as an application of the experimental Method from 1st semester to Graduate-level at Tufts University
+**VI. Iterative Morphosyntax**
+* Treebanking Pedagogy as an application of the experimental Method from 1st semester to Graduate-level at Tufts University
