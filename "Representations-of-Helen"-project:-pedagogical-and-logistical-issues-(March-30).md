@@ -17,7 +17,7 @@ majors and minors and in support of other programs
 * Small programs and their needs
 
 **II. The expanding “market" of the non-traditional student**
-MOOCs and the Heroes course
+* MOOCs and the Heroes course
 
 **III. Sunoikisis**
 * Support for language instruction
