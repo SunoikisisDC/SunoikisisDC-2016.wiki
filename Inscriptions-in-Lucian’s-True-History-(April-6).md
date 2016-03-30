@@ -31,6 +31,7 @@ Explain why the question of metadata and taxonomy is a central one for the study
 
 ### Exercise
 As a possible assignment, the students will have to
+
 1. find the false inscriptions in Lucian's books (searching for them in Greek or in translation)
  
 1. using the categories as classified on the [Eagle Vocabularies page](http://www.eagle-network.eu/resources/vocabularies/), define the material, object type, type of text characterizing Lucian's false inscriptions
