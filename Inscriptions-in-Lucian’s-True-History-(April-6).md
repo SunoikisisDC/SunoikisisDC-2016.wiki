@@ -10,8 +10,8 @@ Thus, looking carefully to Lucian's fake inscriptions is a good mean for further
 
 ###Required reading and tools:
 Lucian's _Verae Historiae_, _True History_ I and II, in greek and/or translation, can be consulted in the
-- [Perseus Digital Library](http://data.perseus.org/texts/urn:cts:greekLit:tlg0062.tlg012 with translation) = Lucian. Works. with an English Translation by. A. M. Harmon. Cambridge, MA. Harvard University Press. London. William Heinemann Ltd. 1913.1.
- or Evan Hayes and Stephen Nimis' 2011 edition of the Greek text with running vocabulary and commentary, Revised edition [free for download](http://www.faenumpublishing.com/uploads/2/3/9/8/23987979/lucians_a_true_story_-_hayes_and_nimis_aug_2014.pdf)
+- [Perseus Digital Library](http://data.perseus.org/texts/urn:cts:greekLit:tlg0062.tlg012 with translation) = Lucian. Works. with an English Translation by. A. M. Harmon. Cambridge, MA. Harvard University Press. London. William Heinemann Ltd. 1913.1. or 
+- Evan Hayes and Stephen Nimis' 2011 edition of the Greek text with running vocabulary and commentary, Revised edition [free for download](http://www.faenumpublishing.com/uploads/2/3/9/8/23987979/lucians_a_true_story_-_hayes_and_nimis_aug_2014.pdf)
 - also useful the [Dickinson College Commentaries](http://dcc.dickinson.edu/lucian-true/introduction)
 - a good recent french bilingual edition by A. M. Ozanam, Lucien, _Voyages extraordinaires_, 2009, [Classiques en poche] (http://www.lesbelleslettres.com/livre/?GCOI=22510100074260)
 
