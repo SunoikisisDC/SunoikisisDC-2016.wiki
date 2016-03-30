@@ -8,3 +8,32 @@ Kenny Morrell (Rhodes College and Harvard's CHS)
 * [Live Broadcast](http://www.youtube.com/watch?v=8K7kVrfdRXo)
 
 ***
+I. Classics within institutions of the liberal arts in the
+United states
+A. The nature of the college curriculum (i.e., the major
+accounts for a considerable but not exclusive part of
+an undergraduate’s program of study)
+B. The role that a classics programs plays both for
+majors and minors and in support of other programs
+C. Small programs and their needs
+
+II. The expanding “market" of the non-traditional student:
+MOOCs and the Heroes course
+
+III. Sunoikisis
+A. Support for language instruction
+B. Adding courses in translation: the Iliad course
+(adapting online paradigm to LACs)
+
+IV. The CIC-CHS initiatives
+A. Enabling professors in other disciplines to use works
+from ancient Greece and Rome
+B. New focus on transforming the classroom and
+alignment with Sunoikisis
+
+V. The Odyssey and Euripides courses [20 mintues; Gwen]
+A. Inter-institutional structure
+B. Digital infrastructure
+C. Successes and challenges (with maybe an example
+of the students’ work)
+D. Ideas about where to go from here
