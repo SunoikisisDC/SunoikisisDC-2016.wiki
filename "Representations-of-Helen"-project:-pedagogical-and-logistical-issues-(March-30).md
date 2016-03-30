@@ -31,11 +31,11 @@ from ancient Greece and Rome
 B. New focus on transforming the classroom and
 alignment with Sunoikisis
 
-V. The Odyssey and Euripides courses [20 mintues; Gwen]
+V. The Odyssey and Euripides courses
 A. Inter-institutional structure
 B. Digital infrastructure
 C. Successes and challenges (with maybe an example
 of the students’ work)
 D. Ideas about where to go from here
 
-VI. Iterative Morphosyntax: Treebanking Pedagogy as an application of the experimental Method from 1st semester to Graduate-level at Tufts University [20 mintues] 
+VI. Iterative Morphosyntax: Treebanking Pedagogy as an application of the experimental Method from 1st semester to Graduate-level at Tufts University 
