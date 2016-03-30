@@ -2,7 +2,7 @@
 
 March 30, 2016: 17h00-18h15 CET
 
-Kenny Morrell (Rhodes College and Harvard's CHS)
+Ryan Fowler (Franklin & Marshall College), Gwen Gruber (The University of Iowa), J. Matthew Harrington (Tufts University), and Kenny Morrell (Rhodes College and Harvard's CHS)
 
 * Slides
 * [Live Broadcast](http://www.youtube.com/watch?v=8K7kVrfdRXo)
@@ -37,3 +37,5 @@ B. Digital infrastructure
 C. Successes and challenges (with maybe an example
 of the students’ work)
 D. Ideas about where to go from here
+
+VI. Iterative Morphosyntax: Treebanking Pedagogy as an application of the experimental Method from 1st semester to Graduate-level at Tufts University [20 mintues] 
