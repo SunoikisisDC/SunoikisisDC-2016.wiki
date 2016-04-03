@@ -5,5 +5,5 @@ Monica Berti (University of Leipzig), Stelios Chronopoulos (University of Freibu
 ***
 
 ### Resources
-* [Digital Athenaeus](http://digitalathenaeus.github.io/)
-* [Casaubon-Kaibel Reference Converter](http://digitalathenaeus.org/)
+* [Digital Athenaeus](http://www.digitalathenaeus.org)
+* [Casaubon-Kaibel Reference Converter](http://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
