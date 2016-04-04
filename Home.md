@@ -25,7 +25,7 @@
 7. [3D Imaging, Scanning, Printing (March 16)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Imaging,-Scanning,-Printing-%28March-16%29)
 8. [3D Modelling for Cultural Heritage (March 23)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/3D-Modelling-for-Cultural-Heritage-%28March-23%29)
 9. [Teaching Classics in the digital era: pedagogical and logistical issues (March 30)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Teaching-Classics-in-the-digital-era:-pedagogical-and-logistical-issues-%28March-30%29)
-10. [Inscriptions in Lucian’s True History (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Inscriptions-in-Lucian%E2%80%99s-True-History-%28April-6%29)
+10. [Inscriptions in Lucian’s True Stories (April 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Inscriptions-in-Lucian%E2%80%99s-True-Stories-%28April-6%29)
 11. [Odyssey: Named Entities Annotation, Translation Alignment (April 13)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-13%29)
 12. [Students Presentation (University of Florida) (April 20)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Students-Presentation-%28University-of-Florida%29-%28April-20%29)
 13. [Aristotle: Translation Alignment (Greek, Latin, Arabic) (April 27)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29)
