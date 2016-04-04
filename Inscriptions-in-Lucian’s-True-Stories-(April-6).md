@@ -2,6 +2,9 @@
 
 Michèle Brunet (University Lumière Lyon 2) and her Students
 
+* Slides
+* [Live Broadcast](http://www.youtube.com/watch?v=VbK9T4JHjy4)
+
 ***
 ###Aim of the session:
 A lot of work has already been done about intertextuality and the use of computational methods to discover imitative textual allusions and citations. With the help of Lucian's _True Histories_, that is to say from the standpoint of someone living in the Ancient world, this session aims to provide a very gentle introduction to the definition and study of (greek) inscriptions : how were they made and written ? What were they designed for ? In which circumstances were they used ? Where could they be displayed ? Drawing on these questions, we will see how digital tools and on line resources can be used for the study of inscriptions with are both texts and artefacts but also for the commentary of an ancient text.
