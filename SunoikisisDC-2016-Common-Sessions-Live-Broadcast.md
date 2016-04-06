@@ -7,3 +7,4 @@
 * [SunoikisisDC 2016 - 7th Common Session, March 16, 2016: 3D Imaging, Scanning, and Printing (Eleni Bozia, Sara Gonzalez, and Valeria Vitale)](https://www.youtube.com/watch?v=bUbd9uaRs_A)
 * [SunoikisisDC 2016 - 8th Common Session, March 23, 2016: 3D Modelling for Cultural Heritage (Valeria Vitale and Gabriel Bodard)](https://www.youtube.com/watch?v=jVtDeC0qUAk)
 * [SunoikisisDC 2016 - 9th Common Session, March 30, 2016: Teaching Classics in the digital era: pedagogical and logistical issue (Ryan Fowler, Gwen Gruber, J. Matthew Harrington, and Kenny Morrell)](https://www.youtube.com/watch?v=8K7kVrfdRXo)
+* [SunoikisisDC 2016 - 10th Common Session, April 6, 2016: Inscriptions in Lucian’s True Stories (Michèle Brunet)](https://www.youtube.com/watch?v=VbK9T4JHjy4)
