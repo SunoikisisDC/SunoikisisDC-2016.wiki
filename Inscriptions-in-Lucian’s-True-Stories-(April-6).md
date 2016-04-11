@@ -1,5 +1,7 @@
 ## Inscriptions in Lucian’s True Stories (April 6)
 
+April 6, 2016: 17h00-18h15 CET
+
 Michèle Brunet (University Lumière Lyon 2) and her Students
 
 * Slides
