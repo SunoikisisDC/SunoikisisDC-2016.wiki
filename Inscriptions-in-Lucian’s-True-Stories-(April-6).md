@@ -4,7 +4,7 @@ April 6, 2016: 17h00-18h15 CET
 
 Michèle Brunet (University Lumière Lyon 2) and her Students
 
-* Slides
+* [Slides](https://www.dropbox.com/s/fd5ha9m9jkz4ily/Inscriptions_Lucian_En.pdf?dl=0)
 * [Live Broadcast](http://www.youtube.com/watch?v=VbK9T4JHjy4)
 
 ***
