@@ -5,7 +5,7 @@ April 13, 2016: 17h00-18h15 CET
 Aurélien Berra (Université Paris-Ouest Nanterre La Défense) and 9 students  
 Master course blog: [Classiques et numériques](http://classnum.hypotheses.org)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/11_11thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=_UZoZH2LK8o)
 
 ***
