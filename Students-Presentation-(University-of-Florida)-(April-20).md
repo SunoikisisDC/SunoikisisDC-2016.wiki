@@ -1,8 +1,10 @@
 ## Students Presentation (University of Florida) (April 20)
 
-Eleni Bozia (University of Florida) and her Students
+April 20, 2016: 17h00-18h15 CEST
 
-***
+Eleni Bozia and her students (University of Florida)
 
 * Slides
 * [Live Broadcast](http://www.youtube.com/watch?v=pSCOMyKj-6E)
+
+***
