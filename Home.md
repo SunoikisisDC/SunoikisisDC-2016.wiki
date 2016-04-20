@@ -13,7 +13,7 @@
 ***
 
 ## SunoikisisDC 2016 Syllabus (class outlines)
-**Common sessions: Wednesdays 17:00-18:15 CET (CEST in Summer)**
+**Common sessions: Wednesdays 17:00-18:15 CET (in Winter) and CEST (in Summer)**
 
 1. [Introduction to the Course (February 3)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Introduction-to-the-Course-%28February-3%29)
 2. [Introduction to Treebanking Part I (February 10)
