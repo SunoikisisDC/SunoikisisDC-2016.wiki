@@ -29,7 +29,7 @@
 11. [Odyssey: Named Entities Annotation, Translation Alignment (April 13)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Odyssey:-named-entities-annotation,-translation-alignment-%28April-13%29)
 12. [Digital Tools for the Arts and Humanities: students’ presentations (University of Florida) (April 20)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Digital-Tools-for-the-Arts-and-Humanities:-students%E2%80%99-presentations-%28University-of-Florida%29-%28April-20%29)
 13. [Aristotle: Translation Alignment (Greek, Latin, Arabic) (April 27)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aristotle:-Translation-Alignment-%28Greek,-Latin,-Arabic%29-%28April-27%29)
-14. [Annotation of Geographical Data: Visualizing Ancient Space (Recogito Implemented Platform) (May 4)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-of-Geographical-Data:-Visualizing-Ancient-Space-%28Recogito-Implemented-Platform%29-%28May-4%29)
+14. [Annotation of Geographical Data: Visualizing Ancient Space (Recogito Implemented Platform) (May 4)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotation-of-Geographical-Data-%28May-4%29)
 15. [Aligned Translations, Treebanking Part I (May 11)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-I-%28May-11%29)
 16. [Aligned Translations, Treebanking Part II (May 18)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Aligned-Translations,-Treebanking-Part-II-%28May-18%29)
 17. [Reading Plato with Digital Tools (May 25)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Reading-Plato-with-Digital-Tools-%28May-25%29)
