@@ -20,7 +20,13 @@ The session is an introduction to what translation alignment is and how it can b
 
 **Required readings**
 
-* Familiarize yourself with  Aristotle, Corpus Aristotelicum, and Bekker Numbering.
+* Familiarize yourself with:
+     * Aristotle: http://plato.stanford.edu/entries/aristotle/.
+     * Corpus Aristotelicum: http://plato.stanford.edu/entries/aristotle/#AriCorChaPriDiv.
+     * Bekker Numbering: https://en.wikipedia.org/wiki/Bekker_numbering.
+     * Aristotle’s Poetics: http://plato.stanford.edu/entries/aristotle/#RheArt.
+     * Form and content of Arist. Po. : https://en.wikipedia.org/wiki/Poetics_(Aristotle)#Form_and_content. 
+     * Aristotle’s Posterior Analytics: https://en.wikipedia.org/wiki/Posterior_Analytics. 
 * Further reading lists (on the translation movements). 
    * D. Gutas, Origins in Baghdad, in R. Pansanu and C. Van Dyke (eds) The Cambridge History of Medieval Philosophy,    Cambridge University Press 2010: pp. 11-25.
    * D. Gutas, Greek Thought, Arabic Culture: The Graeco-Arabic Translation Movement in Baghdad and Early Abbasid Society (2nd-4th/8th-10th centuries), Introduction, Routledge 1998: pp. 1-8.
