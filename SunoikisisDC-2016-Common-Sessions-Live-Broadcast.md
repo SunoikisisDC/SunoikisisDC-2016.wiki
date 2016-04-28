@@ -10,3 +10,4 @@
 * [SunoikisisDC 2016 - 10th Common Session, April 6, 2016: Inscriptions in Lucian’s True Stories (Michèle Brunet)](https://www.youtube.com/watch?v=VbK9T4JHjy4)
 * [SunoikisisDC 2016 - 11th Common Session, April 13, 2016: Odyssey: Named Entities Annotation, Translation Alignment (Aurélien Berra and his students)](https://www.youtube.com/watch?v=_UZoZH2LK8o)
 * [SunoikisisDC 2016 - 12th Common Session, April 20, 2016: Digital Tools for the Arts and Humanities: students’ presentations (University of Florida) (Eleni Bozia)](https://www.youtube.com/watch?v=pSCOMyKj-6E)
+* [SunoikisisDC 2016 - 13th Common Session, April 27, 2016: Aristotle: Translation Alignment (Greek, Latin, Arabic)](https://www.youtube.com/watch?v=P_BpQcAeHXQ)
