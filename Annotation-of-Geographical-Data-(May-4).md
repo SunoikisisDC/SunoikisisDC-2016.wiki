@@ -8,23 +8,34 @@ Chiara Palladino (University of Bari and Leipzig) and Maxim Romanov (University 
 * [Live Broadcast](http://www.youtube.com/watch?v=bGJbktG7yDY)
 
 ***
-### Class outline 
-The session addresses the problem of annotating and visualizing geographical data in premodern sources on a chronological perspective: Greek and Roman geographical writings and Classical Arabic biographies. The description of space in antiquity and the Middle Age was substantially different from the Modern Age, and it used peculiar paradigms and concepts. Such data can be defined in terms of toponyms, spatial divisions, itineraries, landmarks, orientation points, and so on. Recording this type of information in a digital environment through annotation can contribute to our archaeological knowledge, providing evidence about the location of places that do not exist anymore, or about the concrete conditions of travel and movement and the evolution of premodern societies through time; ultimately, the manipulation of these data can help in the visualization of various aspects of the premodern world.  
+
+### Class outline
+ 
+The session addresses the problem of annotating and visualizing geographical data, focusing on premodern sources (Graeco-Roman and Classical Arabic) as a case study. The description of space in antiquity and the Middle Ages was substantially different from the Modern Age, and it used peculiar paradigms and concepts. Such data can be defined in terms of toponyms, spatial divisions, itineraries, landmarks, orientation points, and so on. Recording this type of information in a digital environment through annotation can contribute to a large variety of research purposes, not only for understanding space in itself, but also to focus on historical and social aspects. 
+
 
 ### Syllabus
 
-* General introduction: annotating geographical data in the digital environment 
-* Greek and Roman geography: language and space; problems and strategies 
-* The concept of ancient space through the sources
-* Travelling in the ancient world: Orbis
-* Reading geography in the texts: Hestia 
-* Geographical information in the digital environment: annotation and markup 
-* Digital Islamic history visualized through geographical data 
+*General introduction 
+*Geographical information in the digital environment: annotating geographical entities 
+*Creating geographical data (georeferencing printed maps) 
+*Using geography to understand other things: applications
+Mapping travels in the premodern world: Orbis and al-Thurayya 
+Reading texts through geography: Hestia 
+Social geography of the Islamic world in 600-1300 CE 
 
-### Exercise proposal for the students (or essay)
+### Exercise proposals 
 
-Choose a simulated itinerary on Orbis and retrieve information about the concrete conditions of travel in the Roman world (essay suggestion). 
-Discuss the importance of geographical annotation for our knowledge of the ancient world. 
+* Choose a simulated itinerary on Orbis, selecting places and networks of your choice or using your own dataset (for those who already have a project focused on geographical sources). 
+OR 
+* Build a travel itinerary in the 10th century Islamic world, using the Interactive Geographical Model of the Islamic World (inspired by Orbis) (http://maximromanov.github.io/projects/althurayya_03/): 1) select “Pathfinding”; 2) keep adding places that you want to visit. You can try to recreate the itinerary of Nasir-e Khusraw, a “traditional” map of which can be found at http://nasirkhusraw.iis.ac.uk/journey. Alternatively, you can try to use the same workflow with your own data. (NB: the network cannot be saved at the moment, but you can take a screenshot).
+OR
+* Georeferencing with QGIS (http://www.qgis.org/en/site/): the most efficient way to collect geographical information (coordinates) about a large number of mapped/mappable entities.
+
+### Essay suggestion
+
+Discuss the importance of the spatial dimension for the understanding of a specific research topic, taken from history, sociology, literature, etc.); then, think about how digital methods of annotation and visualization could help in studying and representing the relation between geography and the chosen subject.  
+
 
 ### Bibliography
 
