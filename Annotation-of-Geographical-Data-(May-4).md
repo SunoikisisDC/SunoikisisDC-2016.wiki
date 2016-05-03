@@ -20,9 +20,9 @@ The session addresses the problem of annotating and visualizing geographical dat
 * Geographical information in the digital environment: annotating geographical entities 
 * Creating geographical data (georeferencing printed maps) 
 * Using geography to understand other things: applications
-Mapping travels in the premodern world: Orbis and al-Thurayya 
-Reading texts through geography: Hestia 
-Social geography of the Islamic world in 600-1300 CE 
+- Mapping travels in the premodern world: Orbis and al-Thurayya 
+- Reading texts through geography: Hestia 
+- Social geography of the Islamic world in 600-1300 CE 
 
 ### Exercise proposals 
 
