@@ -30,9 +30,9 @@ Discuss the importance of geographical annotation for our knowledge of the ancie
 
 #### Required reading
 * Tom Elliott and Sean Gillies (2009), “Digital Geography and Classics”, Digital Humanities Quarterly 3.1, Available: http://digitalhumanities.org/dhq/vol/3/1/000031/000031.html 
-* Øyvind Eide, The area told as a story: An inquiry into the relationship between verbal and mapbased expressions of geographical information , Chapters 1 (Introduction) and 2 (Maps and Landscapes): https://kclpure.kcl.ac.uk/portal/files/12582566/Studentthesis-Oyvind_Eide_2013.pdf 
+* Øyvind Eide, _The area told as a story: An inquiry into the relationship between verbal and mapbased expressions of geographical information_, Chapters 1 (Introduction) and 2 (Maps and Landscapes): https://kclpure.kcl.ac.uk/portal/files/12582566/Studentthesis-Oyvind_Eide_2013.pdf 
  
 #### Further reading
 * Walter Scheidel (2013), “The shape of the Roman World”, in Princeton/Stanford working papers in Classics: http://orbis.stanford.edu/
-* Elton Barker, Stefan Bouzarovski, Chris Pelling and Leif Isaksen (2010), Mapping an ancient historian in a digital age: the Herodotus Encoded Space-Text-Image Archive (HESTIA). In Leeds International Classical Studies, 9(2010) article no. 1. http://oro.open.ac.uk/20528/1/hestia_lics2010.pdf 
+* Elton Barker, Stefan Bouzarovski, Chris Pelling and Leif Isaksen (2010), "Mapping an ancient historian in a digital age: the Herodotus Encoded Space-Text-Image Archive (HESTIA)". In Leeds International Classical Studies, 9 (2010) article no. 1. http://oro.open.ac.uk/20528/1/hestia_lics2010.pdf 
 
