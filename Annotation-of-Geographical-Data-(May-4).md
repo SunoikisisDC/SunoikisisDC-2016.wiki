@@ -13,13 +13,13 @@ The session addresses the problem of annotating and visualizing geographical dat
 
 ### Syllabus
 
-* General introduction: annotating geographical data in the digital environment (5 min.)
-* Greek and Roman geography: language and space; problems and strategies (30 min.)	
+* General introduction: annotating geographical data in the digital environment 
+* Greek and Roman geography: language and space; problems and strategies 
 * The concept of ancient space through the sources
 * Travelling in the ancient world: Orbis
 * Reading geography in the texts: Hestia 
 * Geographical information in the digital environment: annotation and markup 
-* Digital Islamic history visualized through geographical data (30 min.)
+* Digital Islamic history visualized through geographical data 
 
 ### Exercise proposal for the students (or essay)
 
