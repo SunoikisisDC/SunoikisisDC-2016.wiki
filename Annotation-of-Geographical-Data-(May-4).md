@@ -46,4 +46,6 @@ Discuss the importance of the spatial dimension for the understanding of a speci
 #### Further reading
 * Walter Scheidel (2013), “The shape of the Roman World”, in Princeton/Stanford working papers in Classics: http://orbis.stanford.edu/
 * Elton Barker, Stefan Bouzarovski, Chris Pelling and Leif Isaksen (2010), "Mapping an ancient historian in a digital age: the Herodotus Encoded Space-Text-Image Archive (HESTIA)". In Leeds International Classical Studies, 9 (2010) article no. 1. http://oro.open.ac.uk/20528/1/hestia_lics2010.pdf 
+* TEI Manual c. 13: People, Dates and Places: http://www.tei-c.org/release/doc/tei-p5-doc/it/html/ND.html 
+
 
