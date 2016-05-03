@@ -4,7 +4,7 @@ April 27, 2016: 17h00-18h15 CEST
 
 Usama A. Gad (Ain-Shams University (Cairo) and University of Heidelberg), Riccardo Strobino (Tufts University).
 
-* Slides
+* [Slides] (https://docs.google.com/presentation/d/1QxP5I9Yx2wClTrHLP0gOtuXU9sLUbUY2wiSFiTn26-M/edit?usp=sharing)
 * [Live Broadcast](http://www.youtube.com/watch?v=P_BpQcAeHXQ)
 
 ***
