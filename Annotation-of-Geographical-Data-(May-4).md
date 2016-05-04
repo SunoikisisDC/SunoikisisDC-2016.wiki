@@ -1,5 +1,3 @@
-## Annotation of Geographical Data (May 4)
-
 May 4, 2016: 17h00-18h15 CEST
 
 Chiara Palladino (University of Bari and Leipzig) and Maxim Romanov (University of Leipzig)
@@ -11,7 +9,7 @@ Chiara Palladino (University of Bari and Leipzig) and Maxim Romanov (University 
 
 ### Class outline
  
-The session addresses the problem of annotating and visualizing geographical data, focusing on premodern sources (Graeco-Roman and Classical Arabic) as a case study. The description of space in antiquity and the Middle Ages was substantially different from the Modern Age, and it used peculiar paradigms and concepts. Such data can be defined in terms of toponyms, spatial divisions, itineraries, landmarks, orientation points, and so on. Recording this type of information in a digital environment through annotation can contribute to a large variety of research purposes, not only for understanding space in itself, but also to focus on historical and social aspects. 
+The session addresses the problem of annotating and visualizing geographical data, focusing on premodern sources (Graeco-Roman and Classical Arabic) as a case study. The description of space in antiquity and the Middle Ages was substantially different from the Modern Age, and it used peculiar paradigms and concepts. Such data can be defined in terms of toponyms, spatial divisions, itineraries, landmarks, orientation points, and so on. Recording this type of information in a digital environment through annotation can contribute to a large variety of research purposes, not only for understanding space in itself, but also to focus on historical and social aspects.  
 
 
 ### Syllabus
@@ -34,7 +32,7 @@ OR
 
 ### Essay suggestion
 
-Discuss the importance of the spatial dimension for the understanding of a specific research topic, taken from history, sociology, literature, etc.); then, think about how digital methods of annotation and visualization could help in studying and representing the relation between geography and the chosen subject.  
+Discuss the importance of the spatial dimension for the understanding of a specific research topic, taken from history, sociology, literature, etc.); then, think about how digital methods of annotation and visualization could help in studying and representing the relation between geography and the chosen subject.   
 
 
 ### Bibliography
@@ -47,5 +45,8 @@ Discuss the importance of the spatial dimension for the understanding of a speci
 * Walter Scheidel (2013), “The shape of the Roman World”, in Princeton/Stanford working papers in Classics: http://orbis.stanford.edu/
 * Elton Barker, Stefan Bouzarovski, Chris Pelling and Leif Isaksen (2010), "Mapping an ancient historian in a digital age: the Herodotus Encoded Space-Text-Image Archive (HESTIA)". In Leeds International Classical Studies, 9 (2010) article no. 1. http://oro.open.ac.uk/20528/1/hestia_lics2010.pdf 
 * TEI Manual c. 13: People, Dates and Places: http://www.tei-c.org/release/doc/tei-p5-doc/it/html/ND.html 
+* EpiDoc Guidelines: Provenance of the Text-Bearing Object: http://www.stoa.org/epidoc/gl/latest/supp-history.html 
+* Maxim Romanov, A DH Exercise: Mapping the Greco-Roman World: http://maximromanov.github.io/2015/04-02.html  (this can also be used as an exercise proposal for students who have an already advanced project on ancient or medieval geography). 
+
 
 
