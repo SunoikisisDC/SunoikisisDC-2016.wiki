@@ -2,7 +2,7 @@ May 4, 2016: 17h00-18h15 CEST
 
 Chiara Palladino (University of Bari and Leipzig) and Maxim Romanov (University of Leipzig)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/14_14thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=bGJbktG7yDY)
 
 ***
