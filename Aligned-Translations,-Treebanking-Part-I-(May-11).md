@@ -2,7 +2,21 @@
 May 11, 2016: 17h00-18h15 CEST
 
 Neven Jovanovič (University of Zagreb) and Anise D'Orange Ferreira (UNESP Araraquara)
-* Slides
+
+### Session Plan
+
+* Introduction: what is alignment, why should we care, how do we do it?
+* Demonstration: we do different kinds of aligning and comment on the process.
+* Conclusion: discuss!
+* And you try it out too!
+
+### Materials
+
+* Slides: on Github, on [croala.ffzg.unizg.hr](http://croala.ffzg.unizg.hr/sunoikisis/sunoikisis-alignment-2016.html)
 * Live Broadcast
+* A [collection of links on Andreas Divus](http://www.bibsonomy.org/user/filologanoga/andreasdivus), a Renaissance translator of Homer into Latin
+
+### Homework (Optional)
+Choose a sentence, align it in Perseids, submit to *Zagreb Homer 2015*, get reviewed by us!
 
 ***
