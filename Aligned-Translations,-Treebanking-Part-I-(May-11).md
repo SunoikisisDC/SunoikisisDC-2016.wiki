@@ -14,12 +14,12 @@ With Petra Šoštarić, Mario Benedik, Dunja Ševerdija (University of Zagreb)
 
 ### Materials
 
-* Slides: on Github, on [croala.ffzg.unizg.hr](http://croala.ffzg.unizg.hr/sunoikisis/sunoikisis-alignment-2016.html)
+* Slides: on Github (TBA), on [croala.ffzg.unizg.hr](http://croala.ffzg.unizg.hr/sunoikisis/sunoikisis-alignment-2016.html)
 * Live Broadcast
 * A [collection of links on Andreas Divus](http://www.bibsonomy.org/user/filologanoga/andreasdivus), a Renaissance translator of Homer into Latin
 * A collection of links on [parallel texts in Greek and Latin](http://www.bibsonomy.org/user/filologanoga/graecelatine)
 
 ### Homework (Optional)
-Choose a sentence, align it in [Perseids](http://perseids.org/), submit to *Zagreb Homer 2015*, get reviewed by us! (See also [Instructions for Submitting](http://sites.tufts.edu/perseids/instructions/reviewing/community-board-review-process/) to Perseids review boards.)
+Choose a sentence, align it in [Perseids](http://perseids.org/), submit to *Zagreb Homer 2015*, get reviewed by us! (See also [Instructions for submitting](http://sites.tufts.edu/perseids/instructions/reviewing/community-board-review-process/) to Perseids review boards.)
 
 ***
