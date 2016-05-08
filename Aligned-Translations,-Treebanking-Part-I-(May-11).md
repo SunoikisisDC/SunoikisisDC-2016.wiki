@@ -5,6 +5,8 @@ May 11, 2016: 17h00-18h15 CEST
 
 With Petra Šoštarić, Mario Benedik, Dunja Ševerdija (University of Zagreb)
 
+### Summary
+
 The common session will introduce the audience to translation alignment, demonstrating the procedure live. We will be aligning sentences from the third book of the Iliad, showing and commenting on alignment of Greek to a very literal Latin translation, alignment of a Latin translation to an English one and to a French one, and alignment of a literal translation to a freer one (both in Latin). We will briefly discuss positive and negative aspects of translation as a tool for understanding language and text, and mention large-scale analyses of digital parallel corpora, as well as digital modelling of translation.
 
 The students will be invited to use the Perseids platform to align sentences on their own and submit them for peer review by the Croatian team.
