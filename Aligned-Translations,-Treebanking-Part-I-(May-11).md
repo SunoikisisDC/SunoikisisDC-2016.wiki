@@ -20,6 +20,6 @@ With Petra Šoštarić, Mario Benedik, Dunja Ševerdija (University of Zagreb)
 * A collection of links on [parallel texts in Greek and Latin](http://www.bibsonomy.org/user/filologanoga/graecelatine)
 
 ### Homework (Optional)
-Choose a sentence, align it in [Perseids](http://perseids.org/), submit to *Zagreb Homer 2015*, get reviewed by us!
+Choose a sentence, align it in [Perseids](http://perseids.org/), submit to *Zagreb Homer 2015*, get reviewed by us! (See also [Instructions for Submitting](http://sites.tufts.edu/perseids/instructions/reviewing/community-board-review-process/) to Perseids review boards.)
 
 ***
