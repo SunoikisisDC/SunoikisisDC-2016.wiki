@@ -5,6 +5,10 @@ May 11, 2016: 17h00-18h15 CEST
 
 With Petra Šoštarić, Mario Benedik, Dunja Ševerdija (University of Zagreb)
 
+* Slides
+* [Live Broadcast](http://www.youtube.com/watch?v=yG1LHCz1I-4)
+
+
 ***
 ### Summary
 
