@@ -5,7 +5,7 @@ May 11, 2016: 17h00-18h15 CEST
 
 With Petra Šoštarić, Mario Benedik, Dunja Ševerdija (University of Zagreb)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/15_15thCommonSession.pdf) (PDF)
 * [Live Broadcast](http://www.youtube.com/watch?v=yG1LHCz1I-4)
 
 
