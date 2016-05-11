@@ -25,7 +25,7 @@ The students are invited to use the Perseids platform to align sentences on thei
 
 ### Materials
 
-* Slides: on Github (TBA), on [croala.ffzg.unizg.hr](http://croala.ffzg.unizg.hr/sunoikisis/sunoikisis-alignment-2016.html)
+* Slides: on [Github](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/15_15thCommonSession.pdf), on [croala.ffzg.unizg.hr](http://croala.ffzg.unizg.hr/sunoikisis/sunoikisis-alignment-2016.html)
 * Live Broadcast
 * A [collection of links on Andreas Divus](http://www.bibsonomy.org/user/filologanoga/andreasdivus), a Renaissance translator of Homer into Latin
 * A collection of links on [parallel texts in Greek and Latin](http://www.bibsonomy.org/user/filologanoga/graecelatine)
