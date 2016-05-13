@@ -1,7 +1,7 @@
 ## Aligned Translations, Treebanking Part I
 May 11, 2016: 17h00-18h15 CEST
 
-[Neven Jovanović](http://orcid.org/0000-0002-9119-399X) (University of Zagreb) and Anise D'Orange Ferreira (UNESP Araraquara)
+[Neven Jovanović](http://orcid.org/0000-0002-9119-399X) (University of Zagreb)
 
 With Petra Šoštarić, Mario Benedik, Dunja Ševerdija (University of Zagreb)
 
