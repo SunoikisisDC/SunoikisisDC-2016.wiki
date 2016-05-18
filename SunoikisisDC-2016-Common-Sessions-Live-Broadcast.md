@@ -13,3 +13,4 @@
 * [SunoikisisDC 2016 - 13th Common Session, April 27, 2016: Aristotle: Translation Alignment (Greek, Latin, Arabic) (Usama A. Gad and Riccardo Strobino)](https://www.youtube.com/watch?v=P_BpQcAeHXQ)
 * [SunoikisisDC 2016 - 14th Common Session, May 4, 2016: Annotation of Geographical Data (Chiara Palladino and Maxim Romanov)](https://www.youtube.com/watch?v=bGJbktG7yDY)
 * [SunoikisisDC 2016 - 15th Common Session, May 11, 2016: Aligned Translations, Treebanking Part I (Neven Jovanović, Petra Šoštarić, Mario Benedik, Dunja Ševerdija)](https://www.youtube.com/watch?v=yG1LHCz1I-4)
+* [SunoikisisDC 2016- 16th Common Session, May 18, 2016): Aligned Translations, Treebanking Part II (Anise D'Orange Ferreira)](https://www.youtube.com/watch?v=Hy8O9uVYsTo)
