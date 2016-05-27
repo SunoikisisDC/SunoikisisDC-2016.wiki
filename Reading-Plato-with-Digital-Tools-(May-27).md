@@ -12,6 +12,7 @@ During the session possibilities of reading and understanding Plato’s works us
 Plato’s _Phaedo_ is considered as one of the most distinguished dialogues due to its philosophical, religious and mythological aspects and its influence on Neo-Platonism and Christian Theology. Despite the fact that _Phaedo_ has been investigated many times from different points of view by classicists and philosophers, the philological aspects of the dialogue (its morpho-syntactical and stylistic peculiarities) have not been studied, especially in the context of digital humanities, using the advanced methods of digital philology.
 
 After successful research on Plato’s _Phaedo_ using digital tools, the following results could be achieved:
+
 1. Research will be done on linguistic and stylistic peculiarities of Plato’s _Phaedo_ using interdisciplinary approach and digital methods;
 
 2. Comparative analysis of the results achieved through traditional philological and digital methods will be provided;
