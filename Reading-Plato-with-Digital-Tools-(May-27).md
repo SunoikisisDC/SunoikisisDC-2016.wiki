@@ -17,3 +17,5 @@ After successful research on Plato’s _Phaedo_ using digital tools, the followi
 3. Plato’s _Phaedo_ will be treebanked and annotated for research and teaching (e-learning) purposes;
 4. Digital philology methods will be introduced into Platonists society;
 5. Both students working with Ancient Greek and wider society interested in classics will be supported with a system localized for different language speakers.
+
+[Plato's _Phaedo_ Summary](http://www.cliffsnotes.com/literature/e/euthyphro-apology-crito-and-phaedo/summary-and-analysis/phaedo)
