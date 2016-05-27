@@ -4,7 +4,7 @@ May 27, 2016: 17h00-18h15 CEST
 Irine Darchia (Associate Professor in Classics, Institute of Classical, Byzantine and Modern Greek Studies, Ivane Javakhishvili Tbilisi State University, Georgia)
 
 * Slides
-* Live Broadcast
+* [Live Broadcast](http://www.youtube.com/watch?v=xuFJNVwfNiU)
 
 ***
 During the session possibilities of reading and understanding Plato’s works using digital tools will be discussed based on Plato’s _Phaedo_.
