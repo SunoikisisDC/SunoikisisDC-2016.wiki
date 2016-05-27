@@ -13,9 +13,13 @@ Plato’s _Phaedo_ is considered as one of the most distinguished dialogues due 
 
 After successful research on Plato’s _Phaedo_ using digital tools, the following results could be achieved:
 1. Research will be done on linguistic and stylistic peculiarities of Plato’s _Phaedo_ using interdisciplinary approach and digital methods;
+
 2. Comparative analysis of the results achieved through traditional philological and digital methods will be provided;
+
 3. Plato’s _Phaedo_ will be treebanked and annotated for research and teaching (e-learning) purposes;
+
 4. Digital philology methods will be introduced into Platonists society;
+
 5. Both students working with Ancient Greek and wider society interested in classics will be supported with a system localized for different language speakers.
 
 [Plato's _Phaedo_ Summary](http://www.cliffsnotes.com/literature/e/euthyphro-apology-crito-and-phaedo/summary-and-analysis/phaedo)
