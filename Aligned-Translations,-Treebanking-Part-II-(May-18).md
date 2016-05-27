@@ -2,7 +2,7 @@
 May 18, 2016: 17h00-18h15 CEST
 
 Anise D'Orange Ferreira (UNESP Araraquara)
-* Slides
+* Slides: [slides1] (https://drive.google.com/file/d/0BzWgyyc96J7LVnB5M0xDcGdqSWM/view?usp=sharing)
 * [Live Broadcast](http://www.youtube.com/watch?v=Hy8O9uVYsTo)
 
 ***
