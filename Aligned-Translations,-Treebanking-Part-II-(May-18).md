@@ -32,5 +32,5 @@ The target corpus for this session will be the alignment Greek-Portuguese and En
 ### Homework (Optional)
 After reading TEI P5 XML Guidelines,  choose the essential and minimal tags for the following entries:
 
-* γαλακτοειδήϚ, ήϚ, έϚ semelhante ao leite. 〈γάλα, εἶδοϚ〉
-*     Γαλατία, αϚ (ἡ)   1   Galácia, região da Ásia Menor   2   Gália, região da Europa Ocidental.
+* γαλακτοειδής, ής, ές semelhante ao leite. 〈γάλα, εἶδος〉
+*     Γαλατία, ας (ἡ)   1   Galácia, região da Ásia Menor   2   Gália, região da Europa Ocidental.
