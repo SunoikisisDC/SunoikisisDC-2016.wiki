@@ -1,7 +1,10 @@
 ## Annotating Quotations and Text Reuses (June 8)
+June 8, 2016: 17h00-18h15 CEST
 
-Monica Berti (University of Leipzig), Stelios Chronopoulos (University of Freiburg), and Aurélien Berra (Université Paris-Ouest Nanterre La Défense)
+Aurélien Berra (Université Paris-Ouest Nanterre La Défense), Monica Berti (University of Leipzig), and Stelios Chronopoulos (University of Freiburg)
 
+* Slides
+* Live Broadcast
 ***
 
 ### Resources
