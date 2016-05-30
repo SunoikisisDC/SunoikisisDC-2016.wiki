@@ -1,8 +1,12 @@
 ## Text and Digital Editing (Lexicography and Geography) (June 1)
+June 1, 2016: 17h00-18h15 CEST
 
 Stelios Chronopoulos (University of Freiburg) and Chiara Palladino (University of Bari and Leipzig)
 
+* Slides
+* [Live Broadcast](http://www.youtube.com/watch?v=oqd_nhxY9ew)
 
+***
 ## Aim of the session
 
 The session will offer a general framework of advanced applications of TEI XML, focusing on specific texts belonging to technical genres and having a very peculiar lexicon and structure. 
