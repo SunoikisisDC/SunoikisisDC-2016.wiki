@@ -24,7 +24,7 @@ The students will become aware of the peculiarities and the problems connected w
 * A simple practical application:  Transforming xml documents: indexes of place names
 * Dynamic Lexica: 
 * General introduction: what are Dynamic Lexica? 
-* An example of dynamic lexicon from the ancient world 
+* An example of dynamic lexicon from the ancient world: http://dynamiclexicon.com/
 
 ## Exercise proposal (essay)
 
