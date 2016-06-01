@@ -15,3 +15,4 @@
 * [SunoikisisDC 2016 - 15th Common Session, May 11, 2016: Aligned Translations, Treebanking Part I (Neven Jovanović, Petra Šoštarić, Mario Benedik, Dunja Ševerdija)](https://www.youtube.com/watch?v=yG1LHCz1I-4)
 * [SunoikisisDC 2016- 16th Common Session, May 18, 2016: Aligned Translations, Treebanking Part II (Anise D'Orange Ferreira)](https://www.youtube.com/watch?v=Hy8O9uVYsTo)
 * [SunoikisisDC 2016 - 17th Common Session, May 27, 2016: Reading Plato with Digital Tools (Irine Darchia)](https://www.youtube.com/watch?v=xuFJNVwfNiU)
+* [SunoikisisDC 2016 - 18th Common Session, June 1, 2016: Text and Digital Editing (Lexicography and Geography) (Stylianos Chronopoulos, Chiara Palladino, and Tariq Yousef)](https://www.youtube.com/watch?v=9JgZSygJ6I4)
