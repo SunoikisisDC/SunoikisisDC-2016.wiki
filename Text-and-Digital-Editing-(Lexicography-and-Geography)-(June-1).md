@@ -1,5 +1,5 @@
 ## Text and Digital Editing (Lexicography and Geography) (June 1)
-June 1, 2016: 17h00-18h15 CEST
+June 1, 2016: 17h30-18h45 CEST
 
 Stelios Chronopoulos (University of Freiburg), Tariq Yousef (University of Leipzig), Chiara Palladino (University of Bari and Leipzig)
 
