@@ -4,7 +4,7 @@ June 1, 2016: 17h30-18h45 CEST
 Stelios Chronopoulos (University of Freiburg), Tariq Yousef (University of Leipzig), Chiara Palladino (University of Bari and Leipzig)
 
 * Slides
-* [Live Broadcast](http://www.youtube.com/watch?v=oqd_nhxY9ew)
+* [Live Broadcast](https://www.youtube.com/watch?v=9JgZSygJ6I4)
 
 ***
 ## Aim of the session
