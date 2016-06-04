@@ -14,11 +14,11 @@ The aim of this session is to work with quotations and text reuses of ancient Gr
 ### Session Plan
 The session plan includes two different parts:
 
-**1.** **Quotations and Text Reuses in the _Deipnosophists_ of Athenaeus of Naucratis** (Monica Berti - 30 minutes)
+**1.** ... (Stylianos Chronopoulos - 30 minutes)
+
+**2.** **Quotations and Text Reuses in the _Deipnosophists_ of Athenaeus of Naucratis** (Monica Berti - 30 minutes)
 * This part of the common session aims at showing how to annotate quotations and text reuses within the [_Deipnosophists_](http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0008.tlg001.perseus-grc2:1.1) of Athenaeus of Naucratis. The work will be based on data extracted from digital versions of print indexes of the _Deipnosophists_ (available at [http://www.digitalathenaeus.org/](http://www.digitalathenaeus.org/)). Annotations will be performed through the [Perseids](http://sites.tufts.edu/perseids/) platform.
 * Assignment (optional): 1) disambiguate Casaubon-Kaibel references in Athenaeus' indexes (see "tools" in the [Digital Athenaeus](http://www.digitalathenaeus.org/)); 2) annotate quotations and text reuses in Athenaeus through the Perseids platform following the [instructions](https://sites.tufts.edu/perseids/instructions/text-reuse-instructions/instructions-for-annotating-quotation-sources-in-athenaeus/).
-
-**2.** ... (Stylianos Chronopoulos - 30 minutes)
 
 ### Links
 * [Digital Athenaeus](http://www.digitalathenaeus.org)
