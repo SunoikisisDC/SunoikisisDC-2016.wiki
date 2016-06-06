@@ -23,4 +23,3 @@ The session plan includes two different parts:
 ### Links
 * [Digital Athenaeus](http://www.digitalathenaeus.org)
 * [Casaubon-Kaibel Reference Converter](http://www.digitalathenaeus.org/tools/Casaubon-Kaibel_converter/)
-* [Perseids](http://sites.tufts.edu/perseids/)
