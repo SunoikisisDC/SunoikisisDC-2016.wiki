@@ -14,7 +14,7 @@ The aim of this session is to work with quotations and text reuses of ancient Gr
 ### Session Plan
 The session plan includes two different parts:
 
-**1.** ... (Stylianos Chronopoulos - 30 minutes)
+**1.** **Citation onotolgies**: [CiTO](http://www.sparontologies.net/ontologies/cito/source.html) (see also [David Shotton, “CiTO, the Citation Typing Ontology”, Journal of Biomedical Semantics2010 (1, Suppl 1): S6. DOI: 10.1186/2041-1480-1-S1-S6](https://jbiomedsem.biomedcentral.com/articles/10.1186/2041-1480-1-S1-S6)) and [Sharing Ancient Wisdoms (SAWS)](http://www.ancientwisdoms.ac.uk/) (Stylianos Chronopoulos - 30 minutes)
 
 **2.** **Quotations and Text Reuses in the _Deipnosophists_ of Athenaeus of Naucratis** (Monica Berti - 30 minutes)
 * This part of the common session aims at showing how to work with information pertaining to quotations and text reuses within the [_Deipnosophists_](http://www.perseus.tufts.edu/hopper/text?doc=urn:cts:greekLit:tlg0008.tlg001.perseus-grc2:1.1) of Athenaeus of Naucratis. The work will be based on data extracted from digital versions of print indexes of the _Deipnosophists_ (available at [http://www.digitalathenaeus.org/](http://www.digitalathenaeus.org/)).
