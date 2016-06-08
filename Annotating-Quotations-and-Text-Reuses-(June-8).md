@@ -3,7 +3,7 @@ June 8, 2016: 17h00-18h15 CEST
 
 Monica Berti (University of Leipzig) and Stylianos Chronopoulos (University of Freiburg)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/19_19thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=imwmJwHkkx4)
 
 ***
