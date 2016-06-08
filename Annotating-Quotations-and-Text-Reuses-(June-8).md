@@ -14,7 +14,7 @@ The aim of this session is to work with quotations and text reuses of ancient Gr
 ### Session Plan
 The session plan includes two different parts:
 
-**1.** **Citation onotolgies** (Stylianos Chronopoulos - 30 minutes)
+**1.** **Citation ontologies** (Stylianos Chronopoulos - 30 minutes)
 * [CiTO](http://www.sparontologies.net/ontologies/cito/source.html) (see also [David Shotton, “CiTO, the Citation Typing Ontology”, Journal of Biomedical Semantics2010 (1, Suppl 1): S6. DOI: 10.1186/2041-1480-1-S1-S6](https://jbiomedsem.biomedcentral.com/articles/10.1186/2041-1480-1-S1-S6))
 * [Sharing Ancient Wisdoms (SAWS)](http://www.ancientwisdoms.ac.uk/)
 
