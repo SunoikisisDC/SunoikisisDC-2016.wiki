@@ -3,7 +3,7 @@ June 1, 2016: 18h45-19h00 CEST
 
 Stelios Chronopoulos (University of Freiburg), Tariq Yousef (University of Leipzig), Chiara Palladino (University of Bari and Leipzig)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/18_18thCommonSession.pdf)
 * [Live Broadcast](https://www.youtube.com/watch?v=9JgZSygJ6I4)
 
 ***
