@@ -5,5 +5,5 @@ Monica Berti (University of Leipzig) and Gregory Crane (Tufts University and Uni
 ***
 
 
-* [Sunoikisis Planning Seminar - CHS](http://wp.chs.harvard.edu/sunoikisis/2015/11/18/a-sunoikisis-summer/)
+* [Sunoikisis Course Planning and Faculty Development Seminar - CHS](http://wp.chs.harvard.edu/sunoikisis/faculty/faculty-seminars/): Common day for all participants, June 15, 2016
 
