@@ -1,9 +1,11 @@
 ## Presenting SunoikisisDC 2016 Results at the CHS Common Day (June 15)
 
-Monica Berti (University of Leipzig) and Gregory Crane (Tufts University and University of Leipzig)
+June 8, 2016: 17h00-18h15 CEST
+
+Monica Berti (University of Leipzig)
+
+* [Live Broadcast](http://media.video.harvard.edu/core/live/harvard-chs-live.html)
 
 ***
 
-
 * [Sunoikisis Course Planning and Faculty Development Seminar - CHS](http://wp.chs.harvard.edu/sunoikisis/faculty/faculty-seminars/): Common day for all participants, June 15, 2016
-
