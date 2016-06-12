@@ -4,7 +4,7 @@ June 15, 2016: 17h00-18h15 CEST
 
 Monica Berti (University of Leipzig)
 
-* Live Broadcast
+* [Live Broadcast](http://www.youtube.com/watch?v=UUtVc0hU0Z0)
 
 ***
 
