@@ -1,6 +1,6 @@
 ## Presenting SunoikisisDC 2016 at the CHS Common Day (June 15)
 
-June 15, 2016: 17h00-17h30 CEST
+June 15, 2016: 17h00-18h30 CEST
 
 Monica Berti (University of Leipzig)
 
