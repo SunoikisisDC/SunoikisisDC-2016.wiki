@@ -4,9 +4,8 @@ June 15, 2016: 17h00-17h30 CEST
 
 Monica Berti (University of Leipzig)
 
-* [Live Broadcast](http://www.youtube.com/watch?v=UUtVc0hU0Z0)
+* [Live Broadcast](http://media.video.harvard.edu/core/live/harvard-chs-live.html)
 
 ***
 
 * [Sunoikisis Course Planning and Faculty Development Seminar - CHS](http://wp.chs.harvard.edu/sunoikisis/faculty/faculty-seminars/): Common day for all participants, June 15, 2016
-* [Sunoikisis Course Planning and Faculty Development Seminar Live Broadcast](http://media.video.harvard.edu/core/live/harvard-chs-live.html)
