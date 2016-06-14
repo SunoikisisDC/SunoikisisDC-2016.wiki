@@ -35,7 +35,7 @@
 17. [Reading Plato with Digital Tools (May 27)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Reading-Plato-with-Digital-Tools-%28May-27%29)
 18. [Text and Digital Editing (Lexicography and Geography) (June 1)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Text-and-Digital-Editing-%28Lexicography-and-Geography%29-%28June-1%29)
 19. [Annotating Quotations and Text Reuses (June 8)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotating-Quotations-and-Text-Reuses-%28June-8%29)
-20. [Presenting SunoikisisDC 2016 at the CHS Common Day (June 15)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Presenting-SunoikisisDC-2016-Results-at-the-CHS-Common-Day-%28June-15%29/_edit)
+20. [Presenting SunoikisisDC 2016 at the CHS Common Day (June 15)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Presenting-SunoikisisDC-2016-at-the-CHS-Common-Day-(June-15))
 21. [Digitizing Inscriptions from Georgia (June 22)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Digitizing-Inscriptions-from-Georgia-%28June-22%29)
 22. [Homeric and Epigraphic poetry: Treebank Analysis, Translation Alignment, EpiDoc, Poetic Formulas (June 29)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Homeric-and-Epigraphic-poetry:--Treebank-Analysis,-Translation-Alignment,-EpiDoc,-Poetic-Formulas-%28June-29%29)
 23. [Open Persian (July 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Open-Persian-%28July-6%29)
