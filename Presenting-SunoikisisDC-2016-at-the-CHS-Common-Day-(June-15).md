@@ -2,7 +2,7 @@
 
 June 15, 2016: 17h00-18h30 CEST
 
-Monica Berti (University of Leipzig)
+Monica Berti (University of Leipzig) and Gregory R. Crane (Tufts University and Leipzig University)
 
 * [Live Broadcast](http://media.video.harvard.edu/core/live/harvard-chs-live.html)
 
