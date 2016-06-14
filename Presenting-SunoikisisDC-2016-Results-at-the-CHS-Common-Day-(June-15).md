@@ -1,4 +1,4 @@
-## Presenting SunoikisisDC 2016 Results at the CHS Common Day (June 15)
+## Presenting SunoikisisDC 2016 at the CHS Common Day (June 15)
 
 June 15, 2016: 17h00-17h30 CEST
 
