@@ -1,6 +1,6 @@
 ## Digitizing Inscriptions from Georgia (June 22)
 
-June 22, 2016: 17h00-18h30 CEST
+June 22, 2016: 17h00-18h15 CEST
 
 Irine Darchia and Levan Gordeziani (University of Tbilisi)
 
