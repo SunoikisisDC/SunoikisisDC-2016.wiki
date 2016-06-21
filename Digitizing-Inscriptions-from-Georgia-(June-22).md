@@ -13,7 +13,7 @@ A presentation of the running project _Greek Inscriptions in Georgia. Online Cat
 
 There are several hundreds of Greek inscriptions and graffiti from the 6th century BC till modern times found/ preserved in Georgia. They are published in:
 
-* Tinatin Kauchtschischvili, _Korpus der griechischen Inschriften in Georgien / Corpus of Greek Inscriptions in Georgia_, Tbilisi 2009 (in Georgian, with German summary) and
+* Tinatin Kauchtschischvili, _Korpus der griechischen Inschriften in Georgien / Corpus of Greek Inscriptions in Georgia_, Tbilisi 2009(3) (in Georgian, with German summary) and
 * Marika Nasidze, _Greek Graffiti from Georgia_, Tbilisi 2002 (in Georgian).
 
 We are digitizing ca. 150 inscriptions and graffiti from 6th c. BC till 7th c. AD.
