@@ -9,7 +9,7 @@ Levan Gordeziani (Professor of Ancient History, Institute of World History, Iva
 
 ***
 
-A presentation of the running project _Greek Inscriptions in Georgia. Online Catalogue_ funded by Rustaveli-Foundation – the National Scientific Foundation of Georgia.
+A presentation of the running project _[Greek Inscriptions in Georgia. Online Catalogue](http://epigraphy.iliauni.edu.ge/)_ funded by Rustaveli-Foundation – the National Scientific Foundation of Georgia.
 
 There are several hundreds of Greek inscriptions and graffiti from the 6th century BC till modern times found/ preserved in Georgia. They are published in:
 
