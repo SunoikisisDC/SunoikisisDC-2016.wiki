@@ -17,3 +17,4 @@
 * [SunoikisisDC 2016 - 17th Common Session, May 27, 2016: Reading Plato with Digital Tools (Irine Darchia)](https://www.youtube.com/watch?v=xuFJNVwfNiU)
 * [SunoikisisDC 2016 - 18th Common Session, June 1, 2016: Text and Digital Editing (Lexicography and Geography) (Stylianos Chronopoulos, Chiara Palladino, and Tariq Yousef)](https://www.youtube.com/watch?v=9JgZSygJ6I4)
 * [SunoikisisDC 2016 - 19th Common Session, June 8, 2016: Annotating Quotations and Text Reuses (Monica Berti and Stylianos Chronopoulos)](http://www.youtube.com/watch?v=imwmJwHkkx4)
+* [SunoikisisDC 2016 - 21st Common Session, June 22, 2016: Digitizing Inscriptions from Georgia (Levan Gordeziani)](https://www.youtube.com/watch?v=GaWJ_zxD4B0)
