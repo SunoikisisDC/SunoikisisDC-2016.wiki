@@ -4,7 +4,7 @@ June 22, 2016: 17h00-18h15 CEST
 
 Levan Gordeziani (Professor of Ancient History, Institute of World History, Ivane Javakhishvili Tbilisi State University, Georgia) 
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/21_21thCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=GaWJ_zxD4B0)
 
 ***
