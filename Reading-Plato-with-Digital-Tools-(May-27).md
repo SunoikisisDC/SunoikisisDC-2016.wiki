@@ -3,7 +3,6 @@ May 27, 2016: 17h00-18h15 CEST
 
 Irine Darchia (Associate Professor in Classics, Institute of Classical, Byzantine and Modern Greek Studies, Ivane Javakhishvili Tbilisi State University, Georgia)
 
-* Slides
 * [Live Broadcast](http://www.youtube.com/watch?v=xuFJNVwfNiU)
 
 ***
