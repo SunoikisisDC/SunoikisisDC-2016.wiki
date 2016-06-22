@@ -1,4 +1,4 @@
-## Digitizing Inscriptions from Georgia (June 22)
+## Digitizing Greek Inscriptions from Georgia (June 22)
 
 June 22, 2016: 17h00-18h15 CEST
 
@@ -17,4 +17,4 @@ There are several hundreds of Greek inscriptions and graffiti from the 6th centu
 * Marika Nasidze, _Greek Graffiti from Georgia_, Tbilisi 2002 (in Georgian).
 
 We are digitizing ca. 150 inscriptions and graffiti from 6th c. BC till 7th c. AD.
-After the project is completed, an electronic bilingual (Georgian-English) database of Greek inscriptions found in  Georgia will be availible for everyone.
+After the project is completed, an electronic bilingual (Georgian-English) database of Greek inscriptions found in  Georgia will be available for everyone.
