@@ -37,5 +37,5 @@
 19. [Annotating Quotations and Text Reuses (June 8)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Annotating-Quotations-and-Text-Reuses-%28June-8%29)
 20. [Presenting SunoikisisDC 2016 at the CHS Common Day (June 15)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Presenting-SunoikisisDC-2016-at-the-CHS-Common-Day-(June-15))
 21. [Digitizing Inscriptions from Georgia (June 22)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Digitizing-Inscriptions-from-Georgia-%28June-22%29)
-22. [Homeric and Epigraphic poetry: Treebank Analysis, Translation Alignment, EpiDoc, Poetic Formulas (June 29)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Homeric-and-Epigraphic-poetry:--Treebank-Analysis,-Translation-Alignment,-EpiDoc,-Poetic-Formulas-%28June-29%29)
+22. [Teaching Greek through (digital) epigraphy, epigraphy through Greek (June 29)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Teaching-Greek-through-(digital)-epigraphy,-epigraphy-through-Greek-(June-29))
 23. [Open Persian (July 6)](https://github.com/SunoikisisDC/SunoikisisDC-2016/wiki/Open-Persian-%28July-6%29)
