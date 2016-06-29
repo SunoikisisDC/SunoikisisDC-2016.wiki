@@ -3,7 +3,7 @@ June 29, 2016: 17h00-18h15 CEST
 
 Dimitar Illiev (University of Sofia) and his Students
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/22_22ndCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=Vis6KUfJoM0)
 
 ***
