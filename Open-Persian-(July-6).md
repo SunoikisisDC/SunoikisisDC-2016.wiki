@@ -18,3 +18,17 @@ You can take a look at
 * [AncientGeek: A Historical Language Learning](http://www.dh.uni-leipzig.de/wo/wp-content/uploads/2014/11/Emily-Franzini-Monica-Lent-Maria-Moritz-Maryam-Foradi-and-Thomas-K%C3%B6ntges-Ancient-Geek.pdf)
 * [Hafez and his poems](http://www.iranicaonline.org/articles/hafez)
 * [The English translation alignment of Hafez](http://perseids.org/sites/alignment-prototypes/hafez/index.html)
+
+***
+## Assignment
+1. See this translation alignment:  
+* [H. Wilberforce Clarke](http://sosol.perseids.org/exist-stage/rest/db/app/align-editsentence.xhtml?doc=align.3327.1&s=61)  
+2. And compare it with the this one:  
+* [Getrude Lowthian Bell](http://www.sacred-texts.com/isl/pdh/pdh06.htm)  
+3. Log in Perseids.org  
+4. Press on the "New Text Alignment" tab  
+5. Use this [URN](http://cts.perseids.org/api/cts/?request=GetPassage&urn=urn:cts:farsiLit:hafez.divan.perseus-far1:4.61) to upload the original text  
+6. Copy and Paste the Bell's translation in the "Enter Text in Language 2:" field  
+7. Click "Align" button  
+8. Try to align this translation based on the Clarke's translation  
+What are your observations?
