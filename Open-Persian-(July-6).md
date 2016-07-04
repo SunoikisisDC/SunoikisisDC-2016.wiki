@@ -25,7 +25,7 @@ You can take a look at
 2. And compare it with the this one: [Getrude Lowthian Bell](http://www.sacred-texts.com/isl/pdh/pdh06.htm)    
 3. Log in Perseids.org    
 4. Press on the "New Text Alignment" tab    
-5. Copy this URN (http://cts.perseids.org/api/cts/?request=GetPassage&urn=urn:cts:farsiLit:hafez.divan.perseus-far1:4.61) in "Enter your own text URI :" to upload the original text    
+5. Copy this URN (http://cts.perseids.org/api/cts/?request=GetPassage&urn=urn:cts:farsiLit:hafez.divan.perseus-far1:4.61) in "Enter your own text URI :" and click the "Select" button to upload the original text    
 6. Copy and Paste the Bell's translation in the "Enter Text in Language 2:" field    
 7. Click "Align" button    
 8. Try to align this translation based on the Clarke's translation    
