@@ -16,3 +16,5 @@ The last part of this session will be about the alignment process of the above m
 ## Material
 You can take a look at  
 * [AncientGeek: A Historical Language Learning](http://www.dh.uni-leipzig.de/wo/wp-content/uploads/2014/11/Emily-Franzini-Monica-Lent-Maria-Moritz-Maryam-Foradi-and-Thomas-K%C3%B6ntges-Ancient-Geek.pdf)
+* [Hafez and his poems](http://www.iranicaonline.org/articles/hafez)
+* [The English translation alignment of Hafez](http://perseids.org/sites/alignment-prototypes/hafez/index.html)
