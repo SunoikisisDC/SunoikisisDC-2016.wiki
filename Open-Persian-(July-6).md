@@ -22,9 +22,9 @@ You can take a look at
 ***
 ## Assignment
 1. See this translation alignment:  
-* [H. Wilberforce Clarke](http://sosol.perseids.org/exist-stage/rest/db/app/align-editsentence.xhtml?doc=align.3327.1&s=61)  
++ [H. Wilberforce Clarke](http://sosol.perseids.org/exist-stage/rest/db/app/align-editsentence.xhtml?doc=align.3327.1&s=61)  
 2. And compare it with the this one:  
-* [Getrude Lowthian Bell](http://www.sacred-texts.com/isl/pdh/pdh06.htm)  
++ [Getrude Lowthian Bell](http://www.sacred-texts.com/isl/pdh/pdh06.htm)  
 3. Log in Perseids.org  
 4. Press on the "New Text Alignment" tab  
 5. Use this [URN](http://cts.perseids.org/api/cts/?request=GetPassage&urn=urn:cts:farsiLit:hafez.divan.perseus-far1:4.61) to upload the original text  
