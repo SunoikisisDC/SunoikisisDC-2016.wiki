@@ -3,7 +3,7 @@ July 6, 2016: 17h00-18h15 CEST
 
 Maryam Foradi (University of Leipzig)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/23_23rdCommonSession.pdf)
 * [Live Broadcast](http://www.youtube.com/watch?v=N12FRxNu1Rw)
 
 ***
