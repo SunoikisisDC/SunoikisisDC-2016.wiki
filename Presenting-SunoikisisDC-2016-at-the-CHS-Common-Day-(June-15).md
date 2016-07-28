@@ -5,7 +5,7 @@ June 15, 2016: 17h00-18h30 CEST
 Monica Berti (University of Leipzig) and Gregory R. Crane (Tufts University and Leipzig University)
 
 * [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/20_20thCommonSession.pdf)
-* [Live Broadcast](http://media.video.harvard.edu/core/live/harvard-chs-live.html)
+* [Live Broadcast](http://wp.chs.harvard.edu/sunoikisis/2016/06/24/seminar-common-day-2016/)
 
 ***
 
