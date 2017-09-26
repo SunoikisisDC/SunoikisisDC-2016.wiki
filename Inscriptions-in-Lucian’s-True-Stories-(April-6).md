@@ -13,7 +13,7 @@ A lot of work has already been done about intertextuality and the use of computa
 Lucian's story, a parody of travel tales, and of the very first one, Homer's _Odyssey_, is based on a very clever concept, quite pedagogical: he ensures his readers that everything he says and writes about is not true, in order to make his reader search for some truth in his narrative. All along his journey among books, with allusions and false quotations, Lucian wakes up the reader, makes him laugh and think.
 Thus, looking carefully to Lucian's fake inscriptions is a good mean for further investigation about real ones, and for addressing more theoretical issues as: typology, metadata, controlled vocabularies, authority lists, etc.
 
-###Required reading and tools:
+### Required reading and tools:
 Lucian's _Verae Historiae_, _True History_ I and II, in greek and/or translation, can be consulted in the
 - [Perseus Digital Library](http://data.perseus.org/texts/urn:cts:greekLit:tlg0062.tlg012 with translation) = Lucian. Works. with an English Translation by. A. M. Harmon. Cambridge, MA. Harvard University Press. London. William Heinemann Ltd. 1913.1. or 
 - Evan Hayes and Stephen Nimis' 2011 edition of the Greek text with running vocabulary and commentary, Revised edition [free for download](http://www.faenumpublishing.com/uploads/2/3/9/8/23987979/lucians_a_true_story_-_hayes_and_nimis_aug_2014.pdf)
@@ -25,12 +25,12 @@ Lucian's _Verae Historiae_, _True History_ I and II, in greek and/or translation
 - EpiDoc: [Vocabulary and Indexing Guidelines](http://www.stoa.org/epidoc/gl/latest/app-allidx.html)
 - Eagle Vocabularies : http://www.eagle-network.eu/resources/vocabularies/
 
-###Further reading and consulting:
+### Further reading and consulting:
 - David Bamman, Gregory Crane (2008), The logic and discovery of textual allusion. Proceedings of the 2008 LREC Workshop on Language Technology for Cultural Heritage Data (LaTeCH 2008)[Read online or download](http://hdl.handle.net/10427/42685)
 - David Bamman, "Intertextuality Beyond Words", blog post February 17, 2014 [Read online or download](http://tesserae.caset.buffalo.edu/blog/intertextuality-beyond-words-by-david-bamman/) with many references at the end of the post
 - Laurent Coulon, Frederik Elwert, Emmanuelle Morlock et al. (2015), "Towards a TEI compliant interchange format for Ancient Egyptian-Coptic textual resources", Communication to the Annual Meeting of the TEI Consortium: Connect, Animate, Innovate, Lyon october 2015, [View online or download](http://orbi.ulg.ac.be/handle/2268/187518) (for comparison)
 
-###Essay title
+### Essay title
 Explain why the question of metadata and taxonomy is a central one for the study of ancient inscriptions, considering them as communication devices: at the same time archaeological artefacts and texts.
 
 ### Exercise
