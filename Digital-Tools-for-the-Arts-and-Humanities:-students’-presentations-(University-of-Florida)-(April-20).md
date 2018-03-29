@@ -4,7 +4,7 @@ April 20, 2016: 18h00-19h15 CEST
 
 Eleni Bozia and her students (University of Florida)
 
-* Slides
+* [Slides](https://github.com/SunoikisisDC/SunoikisisDC-2016/blob/master/SunoikisisDC2016_SummerSemester_Slides/12_12thCommonSession.pdf}
 * [Live Broadcast](http://www.youtube.com/watch?v=pSCOMyKj-6E)
 
 ***
