@@ -11,7 +11,7 @@ Eleni Bozia and her students (University of Florida)
 
 **Digital Tools for the Arts and Humanities: Students’ Presentations**
 
-The purpose of the course is to expose students of different fields to interdisciplinary research by introducing the importance of digital tools for enhanced study and research in the humanities and the arts, as well as the significance of understanding digital humanities concepts and how they affect the design of tools. The course implements collaboration between digital scientists, artists, and humanists.
+The purpose of the course is to expose students to different fields to interdisciplinary research by introducing the importance of digital tools for enhanced study and research in the humanities and the arts, as well as the significance of understanding digital humanities concepts and how they affect the design of tools. The course implements collaboration between digital scientists, artists, and humanists.
 
 During the course of the semester we discussed Humanities, Digital Humanities, and Human-centric computing. We explored text-, image-, and audio-based tools and projects.
 Furthermore, we worked with visualization tools, Treebank annotation, using the Arethusa framework, 3D digitization, stylo, xml, and html.
